@@ -210,6 +210,7 @@ A form will be used when you want to get different types of information from the
 FormActivity supports the following input types:
 
 | פרמטר | הסבר |
+| ------ | ------ |
 | TextField | regular text |
 | PictureField | upload a picture |
 
