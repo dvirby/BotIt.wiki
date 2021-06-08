@@ -206,6 +206,15 @@ Session.create_session(feature_name, user)
 
 ## Create a form
 
+A form will be used when you want to get different types of information from the user at once. With FormActivity we can make a from and send it to the user, and when he will press the "send form" button we will get his answers.
+FormActivity supports the following input types:
+-TextField: regular text
+-PictureField: upload a picture
+-CheckBoxField: checklist (multi-choise from given options)
+-DateField: choose a date
+-TimeField: choose a hour 
+
+
 אם הפיצ'ר שנרצה להכין כולל קבלת מידע מסוגים שונים מהמשתמש, נשתמש ב-FormActivity. דרך הפעולה הזו נוכל ליצור טופס עבור המשתמש שבסופו, כאשר ילחץ "שלח טופס" נקבל את התשובות שהמשתמש מילא במערך ונוכל לעשות את עיבוד המידע שלנו איתן בקלות. FormActivity תומך בסוגי האינפוטים הבאים:
 -טקסט חופשי: TextField
 -העלאת תמונה: PictureField
