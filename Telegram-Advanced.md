@@ -209,9 +209,8 @@ Session.create_session(feature_name, user)
 A form will be used when you want to get different types of information from the user at once. With FormActivity we can make a from and send it to the user, and when he will press the "send form" button we will get his answers.
 FormActivity supports the following input types:
 
--TextField: regular text
-
--PictureField: upload a picture
+| TextField | regular text |
+| PictureField | upload a picture |
 
 -CheckBoxField: checklist (multi-choise from given options)
 
