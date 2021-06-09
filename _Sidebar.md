@@ -1,6 +1,6 @@
 ## Must read
 [library feature](feature_library)
-1. Install and configure all you need
+1. [Install and configure all you need]
 2. Tutorial: build you first bot  
 3. FAQ
 
