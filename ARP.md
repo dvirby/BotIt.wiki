@@ -1,10 +1,8 @@
-בדף הזה נבין איך פועל אחד מהפיצ'רים הבסיסיים שיש לבוט שלנו להציע - ARP.
-אם אתם עומדים לכתוב את הפיצ'ר הראשון ועדיין לא לגמרי סגורים איך זה קורה, הדף הזה הוא 
-כנראה בשבילכם.
+In this page we will understand how one of the basic features that our bot has to offer - ARP - works.
 
-# הקוד
+# About the code
 
-הקוד כולו - כולל imports ותיעוד - מונה כמה עשרות שורות. בסוף יש לנו פחות מ-20 שורות בעלות משמעות.
+We actually have less than 20 significant lines of code!
 
 ### המבנה
 
