@@ -1,4 +1,4 @@
-# עבודה עם Google Sheets
+# Working with Google Sheets
 ניתן לעבוד עם Google Sheets באמצעות ספריית `ExternalAPIs.GoogleSheets`.
 ## גישה לSpreadsheet
 על מנת לעבוד עם sheet מסויים יש תחילה להשיג את ה-spreadsheet_id שלו. דרך נוחה היא דרך ה-URL של הקובץ:
