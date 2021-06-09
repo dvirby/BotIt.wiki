@@ -31,8 +31,6 @@ class ARP(BotFeature):
         ...
 ```
 
-<div dir="rtl" align="right">
-
 We will go over everything we see here: 
 
 * `class ARP(BotFeature)` : The decleration of the class which inherits from `botFeature`
@@ -75,8 +73,6 @@ It is recommended to you read before this section the documentation of the [UI] 
         self.ui.clear(session)
         self.ui.summarize_and_close(session, [self.ui.create_contact_view(session, user.name, user.phone_number, user.email)], True)
 ```
-
-<div dir="rtl" align="right">
 
 What we see here?
 
