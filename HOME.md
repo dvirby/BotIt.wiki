@@ -1,4 +1,6 @@
+<p align="center">
 [[https://github.com/dvirby/BotIt/blob/main/other/logo.png]]
+</p>
 
 > # Welcome to `BotIt wiki`!
 
