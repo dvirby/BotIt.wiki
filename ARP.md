@@ -49,7 +49,6 @@ We will go over everything we see here:
 * `is_authorized`: the function accepts a user (Object User) and return whether it has permission to use the feature
 
 * `main` - The function that called when a user starts the feature. This is where the logic of your feature begins. 
-</div>
 
 ### The Logic
 It is recommended to you read before this section the documentation of the [UI] (Using Telegram UI). 
@@ -91,4 +90,3 @@ and there is also `try again` button that call the `try_again` function that cle
 
 * The `button_pressed` function deletes the screen and finishes the running of the feature and sends a summary message using `ui.summarize_and_close` (read about it here [wikitodo]()). The summary message is `ContactView` [wikitodo](views) message of the chosen name.
 
-</div>
