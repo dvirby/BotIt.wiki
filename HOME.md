@@ -1,8 +1,10 @@
 > <div align="right">
-> <img src="https://user-images.githubusercontent.com/57357104/78452952-418b2a00-7697-11ea-9f6f-4d50a973d8f6.png">
+> <img src="https://github.com/dvirby/BotIt/blob/main/other/logo.png">
 <div style="direction: rtl; text-align: right">
 
-> # Welcome to `TalpiBot Wiki`!
+[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
+
+> # Welcome to `BotIt wiki`!
 
 > # חדש לכתיבת פיצ'ר? התחל פה
 > # `הוויקי עדיין בבניה, אם משהו חסר אנא כתבו בקבוצה`
