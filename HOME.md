@@ -1,5 +1,3 @@
-> <img src="https://github.com/dvirby/BotIt/blob/main/other/logo.png">
-
 [[https://github.com/dvirby/BotIt/blob/main/other/logo.png]]
 
 > # Welcome to `BotIt wiki`!
