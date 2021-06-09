@@ -4,10 +4,10 @@ In this page we will understand how one of the basic features that our bot has t
 
 We actually have less than 20 significant lines of code!
 
-### המבנה
+### Structure
 
-כל פיצ'ר ממומש בתור class שיורש מהמחלקה BotFeature. יש כמה מתודות שהפיצ'ר יירש מהמחלקה הזו ושהוא חייב להביא להן מימוש משלו. אף פעם לא תצטרכו לקרוא לפונקציות האלו בעצמכם (אבל כמובן שתוכלו אם תרצו) - חלקים אחרים בבוט כן יקראו להן. ככה זה נראה ב-ARP:
-(כדי לצמצם במקום לא מופיעים כאן כל ה-imports, התיעוד והמימוש של main)
+Each feature class inherited from the BotFeature class.
+This is what it looks like in the code:
 
 ```python
 from BotAPI.Feature.bot_feature import BotFeature
@@ -25,7 +25,7 @@ class ARP(BotFeature):
         return []
 
     def is_authorized(self, user: User) -> bool:
-        return "מתלם" in user.role
+        return "user" in user.role
 
     def main(self, session: Session) -> None:
         ...
