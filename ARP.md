@@ -31,7 +31,7 @@ class ARP(BotFeature):
         ...
 ```
 
-We will go over everything we see here: 
+We will explain everything we see here: 
 
 * `class ARP(BotFeature)` : The decleration of the class which inherits from `botFeature`
  
