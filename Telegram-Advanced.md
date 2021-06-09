@@ -231,6 +231,10 @@ class UserDetailesForm:
 
 
 ```
+Although each field has different input types, it still have two basic arguments.
+
+- name: how the field will look in the form
+- msg: the massage that will be showed to the user whes he taps the field
 
 
 נשים לב שליצירת כל שדה יש שני ארגומנטים בסיסיים - name: איך שהשדה ייראה בטופס, msg: מה ההודעה שתוצג למשתמש כשיקליק על השדה. לחלק מהשדות יש ארגומנטים נוספים, לדוגמה ל MultiChoiceField יש ארגומנט של options, רשימת סטרינגים שמבטאת את האפשרויות לבחירה.
