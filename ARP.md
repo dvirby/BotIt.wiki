@@ -33,31 +33,30 @@ class ARP(BotFeature):
 
 <div dir="rtl" align="right">
 
-נעבור על כל מה שאנחנו רואים כאן:
+We will go over everything we see here: 
 
-* `class ARP(BotFeature)` זו פשוט ההכרזה על המחלקה, ועל כך שהיא יורשת מ-`BotFeature`. אותה השורה תופיע בקוד שלכם, חוץ משם הפיצ'ר ARP. 
+* `class ARP(BotFeature)` : The decleration of the class which inherits from `botFeature`
+ 
 
-* הבנאי `__init__` כאן לא מוסיף כלום לבנאי של `BotFeature`. אתם אף פעם לא תצטרכו לקרוא לבנאי הזה בעצמכם! הבוט יוצר בעצמו אובייקט של הפיצ'ר שלכם כשהוא מתחיל לרוץ.
+* `__init__`: The constructor. you'll never have to call this constructor yourself! The bot itself creates an object of your feature when it starts running.  
 
-* הפונקציה `get_command` פשוט מחזירה את השם של הפיצ'ר.
+* `get_command`: The function return the name of the feature.
 
-* המתודה `get_summarize_views` מחזירה את מה שתרצו להציג למשתמש כשהפיצ'ר מסיים לרוץ. ספציפית כאן אנחנו לא מחזירים כלום, אבל איך אפשר לעשות את זה בכל זאת?
-    - המתודה מקבלת אובייקט `session` כארגומנט (נזכיר שאתם לא צריכים לקרוא למתודה ולא צריכים ליצור את האובייקט, חלקים אחרים בבוט יקראו לה ויעבירו לה את הארגומנט הזה). האובייקט מכיל מידע שיכול להיות שימושי למימוש שלכם, כמו פרטים על המשתמש שאיתו הבוט מדבר - ניתן למצוא תיעוד שלו [כאן](Using the main DB/).
-    - המתודה מחזירה מערך של אובייקטי `View`. ניתן לקרוא עליהם [כאן](Using Telegram UI#אובייקטי View).
+* `get_summarize_views` The get_summarize_views method returns what you want to display to the user when the feature finishes running. Specifically here we do not return anything, but how can it be done anyway?
+- The method accepts a session object as an argument. The object contains information that can be useful for your implmentation, such as details about the user etc. You can read about it here: [session]() 
+- The method returns an array of View objects. You can read about them here: [views]()
 
-* הפונקציה `is_authorized` מקבלת משתמש (אובייקט `User`) וצריכה להחזיר האם יש לו הרשאה להשתמש בפיצ'ר.
+* `is_authorized`: the function accepts a user (Object User) and return whether it has permission to use the feature
 
-* הפונקציה `main` היא הפונקצייה שנקראת כאשר משתמש מתחיל את הפיצ'ר. כאן הלוגיקה של הפיצ'ר שלכם מתחילה.
-
+* `main` - The function that called when a user starts the feature. This is where the logic of your feature begins. 
 </div>
 
-### הלוגיקה
-
-זה בעצם המח של הפיצ'ר. מומלץ לקרוא את התיעוד של ה-[UI](Using Telegram UI) לפני שניגשים לקוד הזה.
+### The Logic
+It is recommended to you read before this section the documentation of the [UI] (Using Telegram UI). 
 
 ```python
     def main(self, session: Session) -> None:
-        self.ui.create_text_view(session, "את מי לחפש?").draw()
+        self.ui.create_text_view(session, "Who to look for?").draw()
         self.ui.get_text(session, self.got_name_from_user)
 
     def got_name_from_user(self, session: Session, name: str) -> None:
@@ -80,12 +79,16 @@ class ARP(BotFeature):
 
 <div dir="rtl" align="right">
 
-מה אנחנו רואים כאן?
+What we see here?
 
-* המתודה `main`, שנקראת ברגע שמשתמש מתחיל את הפיצ'ר, בסך הכל מבקשת מהמשתמש הודעת קלט. ברגע שהמשתמש ישלח הודעה בחזרה, התוכן שלה יועבר (כ-`str` למתודה `got_name_from_user`).
+* The `main` function, (called when a user starts the feature), asks the user for an input message. Once the user sends a message, its contents will be forwarded (as str) to the method got_name_from_user. 
 
-* המתודה `got_name_from_user` **להשלים**
+* The function `got_name_from_user` first read from the DB all the users save it to `users` list and create new list of the names of all the users - `data` list.
+Then it decalres on `try_again` function that will be exaplined soon, and call create_closest_name_view that you can read about it in detail here: [wikitodo]()
+the `create_closest_name_view` function create list of 5 buttons of names in `data` that close to given `name`.
+when one of button is pressed `button_pressed` is called.
+and there is also `try again` button that call the `try_again` function that clear the screen and restart the feature.
 
-* המתודה `button_pressed` מוחקת את כל ההודעות שהפיצ'ר שלח עד כה, ולאחר מכן מסיימת את הריצה של הפיצ'ר ושולחת הודעת סיכום באמצעות `ui.summarize_and_close` (מומלץ להסתכל בתיעוד שלה). הודעת הסיכום היא הודעה אחת מסוג `ContactView`.
+* The `button_pressed` function deletes the screen and finishes the running of the feature and sends a summary message using `ui.summarize_and_close` (read about it here [wikitodo]()). The summary message is `ContactView` [wikitodo](views) message of the chosen name.
 
 </div>
