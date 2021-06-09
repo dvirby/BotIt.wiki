@@ -50,18 +50,18 @@ Example for Copying cell range A1: B10 from sheet `Sheet1`to sheet `Sheet2`:
 from APIs.GoogleSheets import GoogleSheets
 
 with GoogleSheets.get_instance() as gs:
-data = sheets.get_range(
-    "1bO7ZXxMeoh4J4ocZxnyVawm9dH75qBsaCyVojon50Ik",
-    "Sheet1",
-    "A1:B10"
-)
+    data = sheets.get_range(
+        "1bO7ZXxMeoh4J4ocZxnyVawm9dH75qBsaCyVojon50Ik",
+        "Sheet1",
+        "A1:B10"
+    )
 
-sheets.set_range(
-    "1bO7ZXxMeoh4J4ocZxnyVawm9dH75qBsaCyVojon50Ik",
-    "Sheet2",
-    data,
-    "A1:B10"
-)
+    sheets.set_range(
+        "1bO7ZXxMeoh4J4ocZxnyVawm9dH75qBsaCyVojon50Ik",
+        "Sheet2",
+        data,
+        "A1:B10"
+    )
 ```
 
 ## Further reading 
