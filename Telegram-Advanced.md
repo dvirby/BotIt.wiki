@@ -217,20 +217,22 @@ FormActivity supports the following input types:
 | DateField | choose a date |
 | TimeField | choose a hour | 
 
-Each of these fields has an attribut
-לכל שדה כזה יש attribute בשם value שמאותחל ל-None ולאחר מילוי הטופס מתעדכן.
-נניח ואנחנו רוצים לממש פיצ'ר שמעלה לדרייב של המשתמש תמונה של תרגיל פתור, לתוך התיקייה המתאימה בקורס. נתעסק כאן רק בחלק של קליטת הנתונים מהמשתמש, העלאת הקובץ לתיקייה הנכונה קשור ל- Google API.
-כדי ליצור את הטופס, ניצור אובייקט עם קונסטרקטור (פונקציית __init__) בה כל שדה של האובייקט, הוא שדה מסוג מתאים בטופס. לדוגמה, אם נרצה לקבל מהמשתמש את התמונה של התרגיל, שם הקובץ לשמירה, והקורס המתאים לתרגיל (כדי לשים בתיקייה המתאימה), האובייקט ייראה כך:
+Each of these fields has an attribut that after you fill the form will be called value. It will store the data the user sent.
+In the change profile feature, which lets the user change his profile details that are stored in the data base, we use a form. To make the form, we had to creatr an object with a constructor (_init_ function). Each of the function attributes is a field in the form. For instance, to get from the user his name, e-mail adress and is he an admin we will use the following code:
+
 ```python
 
-class TargilUploadForm():
+class UserDetailesForm:
+
     def __init__(self):
-        self.targil_pic = PictureField(name="תמונה של התרגיל",msg = "העלה תמונה של התרגיל")
-        self.targil_name = TextField(name = "שם הקובץ", msg = "איך תרצה לקרוא לתרגיל?")
-        self.course = MultiChoiceField(name = "קורס",msg = "לתיקייה של איזה קורס תרצה להעלות את התרגיל?",options =["דאסט","לינארית 2","מתפ 2","חשמל","סי"])
+        self.eMail = TextField(name="email", msg="What is your E-mail?")
+        self.name = TextField(name="name", msg="What is your name?")
+        self.is_admin = CheckBoxField(name="admin", msg="Are you admin?",options=['yes'])
 
 
 ```
+
+
 נשים לב שליצירת כל שדה יש שני ארגומנטים בסיסיים - name: איך שהשדה ייראה בטופס, msg: מה ההודעה שתוצג למשתמש כשיקליק על השדה. לחלק מהשדות יש ארגומנטים נוספים, לדוגמה ל MultiChoiceField יש ארגומנט של options, רשימת סטרינגים שמבטאת את האפשרויות לבחירה.
 כעת, כדי להציג את הטופס שלנו, ניצור instance של האובייקט ונשתמש ב-ui בפונקציית main של הפיצ'ר:
 
