@@ -1,8 +1,6 @@
-> <div align="right">
 > <img src="https://github.com/dvirby/BotIt/blob/main/other/logo.png">
-<div style="direction: rtl;">
 
-[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
+[[https://github.com/dvirby/BotIt/blob/main/other/logo.png|alt=octocat]]
 
 > # Welcome to `BotIt wiki`!
 
