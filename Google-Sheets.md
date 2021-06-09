@@ -5,7 +5,7 @@ An example for feature that use this tool is (library).
 
 ## Access to Spreadsheet
 In order to work with a sheet we need to get its spreadsheet_id.
-you can find it in the url of the sheet - it will be in tis format: `https://docs.google.com/spreadsheets/d/***spreadsheet_id***/edit#gid=0`
+you can find it in the url of the sheet - it will be in that format: `https://docs.google.com/spreadsheets/d/***spreadsheet_id***/edit#gid=0`
 
 To be able to use functions of access you need to get the object that returned by `()GoogleSheets.get_instance`
 the best way to do it is using 'with' like this as follows:
