@@ -19,8 +19,8 @@
 # Features
 13. [What feature contain?]
 # Examples for features
-15. [ARP] (arp)
-16. [library] (feature_library)
+15. [ARP](arp)
+16. [library](feature_library)
 17. [washing machine]
 18. [groups]
 
