@@ -1,1 +1,1 @@
-a
+[library feature](feature_library).
