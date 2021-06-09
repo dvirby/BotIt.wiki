@@ -1,13 +1,13 @@
 # Working with Google Sheets
 As written in () it is possible to access and use google sheets in your API.
 It is powerful tool that can be very useful
-An example for feature that use this tool is (library).
+An example for feature that use this tool is [library feature](feature_library).
 
 ## Access to Spreadsheet
 In order to work with a sheet we need to get its spreadsheet_id.
 you can find it in the url of the sheet - it will be in that format: `https://docs.google.com/spreadsheets/d/***spreadsheet_id***/edit#gid=0`
 
-To be able to use functions of access you need to get the object that returned by `()GoogleSheets.get_instance`
+To be able to use functions of access you need to get the object that returned by `GoogleSheets.get_instance()`
 the best way to do it is using 'with' like this as follows:
 
 ```python
