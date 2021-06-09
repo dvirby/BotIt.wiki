@@ -42,7 +42,7 @@ for example if we choose to get data from rectangle and save it in variable call
 
 
 ## Example
-An example for feature that use this tool can be found in (library)
+An example for feature that use this tool can be found in [library feature](feature_library).
 
 Example for Copying cell range A1: B10 from sheet `Sheet1`to sheet `Sheet2`: 
 
