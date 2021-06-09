@@ -41,8 +41,8 @@ We will go over everything we see here:
 * `get_command`: The function return the name of the feature.
 
 * `get_summarize_views` The get_summarize_views method returns what you want to display to the user when the feature finishes running. Specifically here we do not return anything, but how can it be done anyway?
-- The method accepts a session object as an argument. The object contains information that can be useful for your implmentation, such as details about the user etc. You can read about it here: [session]() 
-- The method returns an array of View objects. You can read about them here: [views]()
+    - The method accepts a session object as an argument. The object contains information that can be useful for your implmentation, such as details about the user etc. You can read about it here: [session]() 
+    - The method returns an array of View objects. You can read about them here: [views]()
 
 * `is_authorized`: the function accepts a user (Object User) and return whether it has permission to use the feature
 
