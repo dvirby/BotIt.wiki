@@ -9,7 +9,7 @@
 6. [Advanced]
 7. [Forms]
 # API - Tools
-8. [google sheets](Google-Sheets)
+8. [Google sheets](Google-Sheets)
 9. [Scheduled reminde]
 10. [Get closet name]
 11. [Groups API]
@@ -19,8 +19,20 @@
 13. [What feature contain?]
 # Examples for features
 15. [ARP](arp)
-16. [library](feature_library)
-17. [washing machine]
-18. [groups]
+16. [Library](feature_library)
+17. [Washing machine]
+18. [Groups]
+
+# Database
+19. [Why use DB?]
+20. [Object]
+21. [Fields]
+22. [Save and get from the db]
+
+# System description- Architecture of the project
+23. [Explanation of the terms]
+24. [Diagram of the Flow]
+25.
+
 
 
