@@ -6,29 +6,28 @@
 
 </div>
 
-## אובייקטי View
+## View object
 
-שליחת הודעה דרך הבוט תתבצע תמיד בשני שלבים. הראשון הוא יצירת אובייקט מסוג View. זהו אובייקט המייצג משהו שמוצג למשתמש. השלב השני הוא שליחת הview למשתמש.
+Sending a message to the user will be done in two steps. The first one is creating an view type object and the second one is sending that objec to the user. View is an object type that can be sent to the user.
 
-יצירת View נעשית על ידי פעולות יעודיות שקיימות באובייקט self.ui.
+Creatin a view is done by different actions on self.ui, depends on the type of message you want to send.
 
-לאחר שיצרתם View, שליחה שלו מתבצעת על ידי הפעולה draw.
+After creating a View, you can send it with thw draw() function.
 
-ניתן לראות דוגמה לכך ב"שליחת הודעת טקסט".
+These are all the view types and examples of them:
 
-## שליחת הודעות טקסט
+## Sending a text message
 
-יצירת View נעשית על ידי פעולות יעודיות שקיימות באובייקט self.ui. למשל, יצירת הודעת טקסט תתבצע על ידי השורה הבאה:
-
+To create a text massage we will use the create_text_view() function:
 
 ```python
 msg = self.ui.create_text_view(session, text)
 ```
 
-| פרמטר | הסבר |
+| parameter | explanation |
 | ------ | ------ |
-| session | אובייקט session הרגיל, הוא תמיד מועבר לכם כפרמטר. |
-| text | הטקסט שישלח בהודעה. | 
+| session | The regular session object. he is always a parameter |
+| text | The text in the massage | 
 
 לאחר שיצרתם View, שליחה שלו מתבצעת על ידי הפעולה draw:
 
