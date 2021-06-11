@@ -270,6 +270,7 @@ The if statement checks if the user didn't input his name and asks him to do it.
 Our feature will look like this:
 
 
+
 ![image](uploads/fd31a541e64b265695058ecc66de600b/image.png)
 
 בלחיצה על אחד מהכפתורים "הכנס תשובה" נוכל למלא את השדה המתאים. לדוגמה בלחיצה על "קורס" נקבל:
