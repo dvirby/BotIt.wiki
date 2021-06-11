@@ -269,6 +269,7 @@ The if statement checks if the user didn't input his name and asks him to do it.
 
 Our feature will look like this:
 
+![image](https://user-images.githubusercontent.com/82936591/121675914-b5f00300-cabc-11eb-8520-845a0a9bb614.png)
 
 
 ![image](uploads/fd31a541e64b265695058ecc66de600b/image.png)
