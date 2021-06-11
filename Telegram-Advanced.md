@@ -236,16 +236,19 @@ Although each field has different input types, it still have two basic arguments
 - name: how the field will look in the form
 - msg: the massage that will be showed to the user whes he taps the field
 
+Some of the field types have additional arguments, for example CheckBoxField has an argument options - a string list which is the options the user can choose from.
 
-נשים לב שליצירת כל שדה יש שני ארגומנטים בסיסיים - name: איך שהשדה ייראה בטופס, msg: מה ההודעה שתוצג למשתמש כשיקליק על השדה. לחלק מהשדות יש ארגומנטים נוספים, לדוגמה ל MultiChoiceField יש ארגומנט של options, רשימת סטרינגים שמבטאת את האפשרויות לבחירה.
-כעת, כדי להציג את הטופס שלנו, ניצור instance של האובייקט ונשתמש ב-ui בפונקציית main של הפיצ'ר:
+
+To show our form, we will import the form object and use the ui.create_form_view command:
+
 
 ```python
-      
-form = TargilUploadForm()
-self.ui.create_form_view(session, form, "העלאת תרגיל", self.upload_to_google).draw()
+from BotFramework.user_detailes_form import UserDetailesForm
+
+self.ui.create_form_view(session, UserDetailesForm(), "please insert the following details:", self.func1).draw()
 
 ```
+
 
 נשים לב שצריך להעביר גם שם לטופס ופונקציית callback שמקבלת שני ארגומנטים, והם יהיו האובייקט של ה-FormActivity וגם אותו אובייקט שלנו בסוף מילוי הטופס.
 לדוגמה, אם נדרוש שמילוי שם התרגיל הוא חובה, נוכל לבדוק אם הוא None בתחילת הפונקציה ורק אם הוא לא למחוק את הטופס ולהמשיך עם המימוש של הפיצ'ר. במצב זה תחילת הפונקציה self.upload_to_google תראה כך:
