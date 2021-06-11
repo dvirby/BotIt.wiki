@@ -272,13 +272,5 @@ Our feature will look like this:
 ![image](https://user-images.githubusercontent.com/82936591/121675914-b5f00300-cabc-11eb-8520-845a0a9bb614.png)
 
 
-![image](uploads/fd31a541e64b265695058ecc66de600b/image.png)
-
-בלחיצה על אחד מהכפתורים "הכנס תשובה" נוכל למלא את השדה המתאים. לדוגמה בלחיצה על "קורס" נקבל:
-![image](uploads/36749afe496cb024be933d89f82d9567/image.png)
-
-בלחיצה על "דאסט" נחזור לטופס עם הנתונים העדכניים:
-![image](uploads/ac8283cf30033a50f4732281e89dff5d/image.png)
-
-לסיום, כאשר נלחץ על "שלח טופס", תופעל הפונקציה upload_to_google
+When we will press the "send form" button all our details will be saved in the data base
 
