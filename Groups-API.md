@@ -1,4 +1,4 @@
-##Groups API
+## Groups API
 
 The groups API helps making group and managing them. You can see examples of it in the groups( here add a link) feature.
 
@@ -31,7 +31,7 @@ group1.admins = new_admins
 
 ```
 
-## get all the groups where specific user belongs
+## Get all the groups where specific user belongs
 
 ```python
 from APIs.OtherAPIs.DatabaseRelated.Group import groups
@@ -40,7 +40,7 @@ user_groups = groups.get_user_groups(user)
 
 User is the user we want to check. The function will return a list with all the user's groups
  
-## check if an user belong to a spesific group
+## Check if an user belong to a spesific group
 
 There are two ways to check if an user belongs to a spesific group.
 
