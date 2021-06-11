@@ -1,42 +1,44 @@
-בעמוד זו נתאר יכולת חדשה של המערכת - ניהול קבוצות.
+##Groups API
 
-*יכולת זו עדיין בבניה. מוזמנים לעזור לכתוב אותה - פנו לאביחי.*
+The groups API helps making group and managing them. You can see examples of it in the groups( here add a link) feature.
 
+## Why do we need groups?
 
-# רציונל
-לאפשר חלוקה לוגית של אנשים לקבוצות. לכל חניך יהיה את הקבוצות שהוא לוקח בהן חלק (לדוגמה, מחזור, צוות, קבוצת אינפי 1 מתלמי וכו׳). כותבי הפיצ׳רים יוכלו להשתמש במידע הזה על מנת לעשות את הפיצ׳רים שלהם מתוחכמים יותר.
+Groups can be used to send a messege to some specific people, to make an attendance list and much more!
 
-# דוגמאות לשימוש קונספטואלי
+## How to create a new group?
 
-1.  בעזרת אינטגרציה עם מודל נוסיף כל חניך לקבוצות של הקורסים שהוא לוקח באופן אוטומטי. א׳ הקורס יוכל לשלוח לכולם הודעות באופן פשוט. תהייה אופציה לייצר קבוצת ווטסאפ ישירות.
-2.  שליחת הודעות לכלל הקבוצה.
-3.  ווידוצ לפי קבוצה - אם עושים פגישה של כלל סגל א׳ (הידוע בגודלו הרב), אפשר להפעיל ווידו״צ לקבוצה המתאימה, ובכך לדעת מי נמצא.
+To create a new group we need to import groups.py and make a new group object. The group object need to get the group name, description, participants(user type list) and admins(user type list).
 
-# האובייקט GROUP
-
-כל קבוצה מאוחסנת באובייקט שנקרא GROUP. האובייקט הזה מכיל את המידע הבא:
-
-| שם | הסבר |
-| ------ | ------ |
-| name| שם הקבוצה |
-| description| תיאור הקבוצה |
-| participants | אוסף Users אשר מהווים את הקבוצה |
-| admins | אוסף Users אשר מהווים את מנהלי הקבוצה |
-
-
-בהינתן שיש לכם אובייקט GROUP לדוגמא mahzor_40 (בהמשך יהיה הסבר איך לקבל אחד כזה) ניתן לגשת לכל אחד מהאובייקטים הנ"ל על ידי mahzor_40.participants יכיל מערך של כל חניכי מחזר מ'.
- 
-# שימוש
-העבודה עם groups תהיה בדר"כ בקבוצת logic אם כי אפשר להשתמש בה בקובץ UI.
-לפני תחילת העבודה צריך לעשות import: 
 ```python
-from TalpiotAPIs import Group
+from APIs.OtherAPIs.DatabaseRelated.Group import groups
+
+groups.create_new_group("group name", "group description", [user1,user2...], [user 2])
 ```
 
-## קבלת כל הקבוצות ש-USER שייך אליהם
-כל חניך שיש לקבוצות רבות (מחזור מ', מחשביסטים, קפסולת ימין מחזור מ' וכו'..) בשביל לקבל את הקבוצות של משתמש ספציפי נרשום 
+The group will now be saved in the databese.
+
+## Changing group detailes
+
+To change a group detailes with a give group "group1", you just need to change the group's atribbutes and use the .save() function in order to save the new detailes in the data base instead the previous ones:
+
 ```python
-user_groups = Group.get_user_groups(user)
+
+group1.name = new_name
+
+group1.description = new_description
+
+group1.participants = new_participants
+
+group1.admins = new_admins
+
+```
+
+## get all the groups where specific user belongs
+
+```python
+from APIs.OtherAPIs.DatabaseRelated.Group import groups
+user_groups = groups.get_user_groups(user)
 ```
 
 | פרמטר | הסבר |
@@ -66,23 +68,4 @@ if user in gruop:
 ```
 
 
-## ליצור קבוצה חדשה
-ניתן לעשות זאת ישירות מתוך ה PyCharm. בשביל לעשות זאת אתם צריכים לפתוח קובץ פייתון ולהריץ אותו רק פעם אחת בשביל ליצור את הקבוצה.
-```python
-Group.create_new_group(name: str, description: str, participants: [User], admins: [User]) -> None:
-```
 
-| פרמטר | הסבר |
-| ------ | ------ |
-| naem | השם של הקבוצה |
-| description | התיאור של הקבוצה |
-| participants | כל המשתתפים שלוקחים חלק בקבוצה |
-| admins | המנהלים של הקבוצה |
-
-נניח שיש לנו מערך של users של כל הסג"ב. (איך ניתן לקבל אותו ראו [עבודה עם ה-DB המרכזי](Using the main DB))
-אז ניצור את ה-group באופן הבא:
-
-```python
-Group.create_new_group(name='סג"ב 2020', description='קבוצה לסג"ב של 2020', participants=users, admins= 
-[User.objects.filter(name='אלון גרנות')[0]])
-```
