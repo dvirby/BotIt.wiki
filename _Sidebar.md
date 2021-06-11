@@ -12,7 +12,7 @@
 8. [Google sheets](Google-Sheets)
 9. [Scheduled reminde]
 10. [Get closet name]
-11. [Groups API]
+11. [Groups API](Groups API)
 12. [View options]
 
 # Features
