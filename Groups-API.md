@@ -25,11 +25,8 @@ To change a group detailes with a give group "group1", you just need to change t
 ```python
 
 group1.name = new_name
-
 group1.description = new_description
-
 group1.participants = new_participants
-
 group1.admins = new_admins
 
 ```
@@ -41,31 +38,22 @@ from APIs.OtherAPIs.DatabaseRelated.Group import groups
 user_groups = groups.get_user_groups(user)
 ```
 
-| פרמטר | הסבר |
-| ------ | ------ |
-| user | המשתמש שעבורו אנחנו רוצים לקבל את כל הקבוצות שלו |
-
-פונקציה זו תחזיר לנו מערך של כל ה-Groups שהUSER נמצא בהם.
+User is the user we want to check. The function will return a list with all the user's groups
  
-## בדיקת האם USER שייך לקבוצה מסויימת
-יש שתי דרכים לעשות את הבדיקה הנ"ל.
-הדרך הראשונה בהינתן שם של קבוצה ו-USER אז נכתוב: 
+## check if an user belong to a spesific group
+
+There are two ways to check if an user belongs to a spesific group.
+
+The first way is to use the is_user_on_group function and give it the user and the group.
+
 ```python
 is_in_group = Group.is_user_on_group(user, group_name)
 ```
 
-| פרמטר | הסבר |
-| ------ | ------ |
-| user | המשתמש שאנחנו רוצים לבדוקאם הוא נמצא בקבוצה מסויימת |
-| group_name | השם של הקבוצה שאנחנו מעוניינים לבדוק אם המשתמש נמצא בה |
+If the user is in the group is_in_group will be True. Else it will be False
 
-במידה והמשתמש נמצא אזי is_in_group יהיה שווה true ו-false אחרת
-
-הדרך השנייה זה בהינתן שיש לך אובייקט GROUP ואובייקט USER, ניתן לעשות 
+The second way is by an if statement:
 ```python
 if user in gruop:
    code...
 ```
-
-
-
