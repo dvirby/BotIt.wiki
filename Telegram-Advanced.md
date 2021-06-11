@@ -249,25 +249,25 @@ self.ui.create_form_view(session, UserDetailesForm(), "please insert the followi
 
 ```
 
+The command needs to get our form object, a title for the form and the callback function which will get all the user inputs.
 
-נשים לב שצריך להעביר גם שם לטופס ופונקציית callback שמקבלת שני ארגומנטים, והם יהיו האובייקט של ה-FormActivity וגם אותו אובייקט שלנו בסוף מילוי הטופס.
-לדוגמה, אם נדרוש שמילוי שם התרגיל הוא חובה, נוכל לבדוק אם הוא None בתחילת הפונקציה ורק אם הוא לא למחוק את הטופס ולהמשיך עם המימוש של הפיצ'ר. במצב זה תחילת הפונקציה self.upload_to_google תראה כך:
+The callback function will get self, session, form_activity from type FormActivity and the form object. It will be called when the user presses the "send form" button. To get one of the user inputs we will take the value of the input from the form. For instance, if we want to get the user's name we will use the following code:
+
 ```python
 
-def upload_to_google(self,session, form_activity:FormActivity, obj: TargilUploadForm):
-    targil_name = obj.targil_name.value
-    pic = obj.targil_pic.value
-    course = obj.course.value
+ def func1(self, session: Session, form_activity: FormActivity, form: UserDetailesForm):
+        user.name = form.name.value
+        
+        if user.name == None:
+            self.ui.create_text_view(session, "Please insert your name!"
+            return
 
-    if targil_name is None:
-        self.ui.create_text_view(session, "צריך למלא את שם התרגיל!").draw()
-        return
-
-    form_activity.remove()
-    #code for uploading the targil...
 ```
 
-כך ייראה הפיצ'ר שלנו בהפעלתו:
+The if statement checks if the user didn't input his name and asks him to do it.
+
+
+Our feature will look like this:
 
 
 ![image](uploads/fd31a541e64b265695058ecc66de600b/image.png)
