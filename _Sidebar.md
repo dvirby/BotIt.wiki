@@ -7,7 +7,7 @@
 4. [Table of API and description]
 5. [Basic]
 6. [Advanced]
-7. [Forms]
+7. [Forms](Forms)
 # API - Tools
 8. [Google sheets](Google-Sheets)
 9. [Scheduled reminde]
