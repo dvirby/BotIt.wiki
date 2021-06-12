@@ -1,6 +1,6 @@
 ## Groups API
 
-The groups API helps making groups and managing them. You can see examples of it in the [groups feature](Groups-Feature).
+The groups API helps making groups and managing them. You can see examples of it in the [groups features](Groups-Features).
 
 ## Why do we need groups?
 
