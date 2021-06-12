@@ -1,18 +1,18 @@
-In this page you will get all the previous preperations so you can write your first bot.
+In this page you will get all the necessary preperations so you can program your first bot.
 
-## Step 1: create a bot
+## Step 1: Create a bot
 
-1. Open telegram on your computer using Telegram Web or Telegram Desktop.
+1. Open Telegram on your computer using Telegram Web or Telegram Desktop.
 
 2. Search "BotFather" and press on the first option.
 
-3. Press the "/start" command on the lower part of chat (or just send "/start" to him)
+3. Press the "/start" command on the lower part of the chat (or just send "/start" to it)
 
 4. Send "/newbot" command to the bot and choose a bot name and username (note that the username must end with `bot`)
 
-5. Now a message like tha one below will be sent to you. Copy the text in red after HTTP API (your text is going to be different, its okay)
+5. Now a message like the one below will be sent to you. Copy the text in red after HTTP API (your text is going to be different, that's okay)
 
-6 .Well done! You created your first bot! soon you can start coding it.
+6 . Well done! You created your first bot! Soon you can start coding it.
 
 ![image](https://user-images.githubusercontent.com/82936591/121774612-d6d35980-cb8b-11eb-80bd-1c0d8ea0982e.png)
 
