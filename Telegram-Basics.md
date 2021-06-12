@@ -1,20 +1,14 @@
-כאן תמצאו את כל הפעולות הבסיסיות בתקשורת של הבוט בטלגרם.
-
-<div dir="rtl" align="right">
-
-[[_TOC_]]
-
-</div>
+Here you will find all the basic communication with user functions. 
 
 ## View object
 
-Sending a message to the user will be done in two steps. The first one is creating an view type object and the second one is sending that objec to the user. View is an object type that can be sent to the user.
+Sending a message to the user will be done in two steps. The first step is creating a view type object and the second step is sending that object to the user. View is an object type that can be sent to the user.
 
-Creatin a view is done by different actions on self.ui, depends on the type of message you want to send.
+Creating a view is done by different actions on self.ui, depends on the type of the message you want to send.
 
-After creating a View, you can send it with thw draw() function.
+After creating a View, you can send it with the draw() function.
 
-These are all the view types and examples of them:
+These are all the view types and their examples:
 
 ## Sending a text message
 
@@ -29,13 +23,13 @@ msg = self.ui.create_text_view(session, text)
 | session | The regular session object. It is always a parameter |
 | text | The text in the massage | 
 
-After you created a View, tou can send it with the draw() function:
+After you created a View, you can send it with the draw() function:
 
 ```python
 msg.draw()
 ```
 
-You can right these two actions in one line. For instance, if you want to send "hello" to the user, you can use the following code:
+You can write these two actions in one line. For instance, if you want to send the word "hello" to the user, you can use the following code:
 
 ```python
 self.ui.create_text_view(session, "שלום").draw()
@@ -43,9 +37,9 @@ self.ui.create_text_view(session, "שלום").draw()
 
 ## Send a button list
 
-A button list is a text message with buttons below it.You decide what happens when each button is pressed.
+A button list is a text message with buttons below it. You decide what happens when each button is pressed.
 
-Creating a button list View and sending it will look like this:
+For instance creating a button list View and sending it will look like this:
 
 ```python 
 msg = self.ui.create_button_group_view(session, text, buttons)
@@ -69,7 +63,7 @@ self.ui.create_button_view(title, func_to_call)
 | func_to_call | The function that will be called when the user taps the button. It usually gets only the session object but can get more variables if it's lambda |
 | title | The text on the button |
 
-For instance, the following code is taken from the corona updates feature. It sends a button list to the user asking him if he wants to see information about all the countries or about a specific country:
+For instance, the following code is taken from the corona virus updates feature. It sends a button list to the user asking him if he wants to see information about all the countries or about a specific country:
 
 ```python
 buttons = []
@@ -79,7 +73,7 @@ buttons.append(self.ui.create_button_view("choose a specific country", self.get_
 self.ui.create_button_group_view(session, "What would you like to see?", buttons).draw()
 ```
 
-What happens if we want to deliver more information when the button is tapped, like what is the preesed country name? In this case we use lambda.
+What happens if we want to deliver more information when the button is pressed, like what is the name of the country that was clicked upon? In this case we use lambda.
 
 If we want that get_specific_country_name() function will get a coutry name, we will use lambda like this:
 
@@ -91,7 +85,7 @@ buttons.append(self.ui.create_button_view("information about Isreal", lambda s: 
 self.ui.create_button_group_view(session, "what whould you like to see?", buttons).draw()
 ```
 
-Note that in this case lambda is a function that gets only session, but it calles to another function that gets more parameters.
+Note that in this case lambda is a function that gets only session, but it calls to another function that gets more parameters.
 
 `important!` creating and sending button list doesn't stop your code. For example, the following code won't work:
 
@@ -104,7 +98,7 @@ self.ui.create_button_group_view(session, "what whould you like to see?", button
 self.ui.create_text_view(session, "You pressed a button!").draw()
 ```
 
-The "You pressed a button" message will be sent immediately after the buttons, It will not wait for the user to press a button! To make it be sent only after the user will press a buton, it needs to be in a seperate function, like shown before.
+The "You pressed a button" message will be sent immediately after the button list. It will not wait for the user to press a button! In order to make the message be sent only after the user presses a buton, it needs to be in a seperate function, like shown before.
 
 
 ## Send an image
@@ -147,13 +141,11 @@ def get_specific_country_data(self, session: Session, country: str):
 
 ```
 
-When the user will press the button that says "information about Germany" the function will be called with the parameter. Note that both buttons call the same function, get_specific_country_data, but with different parameter - "germany" or "israel"
-שימו לב ששני הכפתורים קוראים לפונקציה get_specific_country_data, אבל עם פרמטר אחר, שמועבר על ידי הלמבדה. כשהמשתמש ילחץ על הכפתור שאומר "מידע על גרמניה" הפונקציה תיקרא עם הפרמטר גרמניה, וכנ"ל אם הוא לוחץ על ישראל.
-
+When the user will press the button that says "information about Germany" the function will be called with the parameter. Note that both buttons call the same function, get_specific_country_data, but with different parameter - "Germany" or "Israel"
 
 ## Get text from user
 
-Getting text frm the user will look like this:
+Getting text from the user will look like this:
 
 ```python
 
@@ -166,7 +158,7 @@ self.ui.get_text(session, func_to_call)
 | session | The regular session object. It is allways a parameter |
 | func_to_call | The function that will be called when the user will send a text message. It gets the session object and the text the user sent | 
 
-For instance, if we want that when the user sends somthing the bot will send it back we will use the following code:
+For instance, if we want that when the user sends a word or a greeting to the bot, the bot will send the same word or greeting back we will use the following code:
 
 ```python
 
@@ -192,7 +184,7 @@ self.ui.get_photo(session, func_to_call)
 
 ```
 
-It's tha same like getting text from the user, but this time the func_to_call() function gets an image, not text  
+It's tha same like getting text from the user, but this time the func_to_call() function gets an image, not text. 
 
 The returned function is a file object type, which you can't work with - you need to download the image itself. You can do it with file.download() function. For instance, the following code will get an image from the user and save it as image.png:
 
