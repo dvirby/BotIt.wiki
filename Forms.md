@@ -1,6 +1,6 @@
 ## Create a form
 
-A form will be used when you want to get different types of information from the user at once. With FormActivity we can make a from and send it to the user, and when he will press the "send form" button we will get his answers.
+A form will be used when you want to get different types of information from the user at once. With FormActivity we can make a from and send it to the user, and when he presses the "send form" button we will get his answers.
 FormActivity supports the following input types:
 
 | TextField | regular text |
@@ -10,8 +10,8 @@ FormActivity supports the following input types:
 | DateField | choose a date |
 | TimeField | choose a hour | 
 
-Each of these fields has an attribut that after you fill the form will be called value. It will store the data the user sent.
-In the change profile feature, which lets the user change his profile details that are stored in the data base, we use a form. To make the form, we had to creatr an object with a constructor (_init_ function). Each of the function attributes is a field in the form. For instance, to get from the user his name, e-mail adress and is he an admin we will use the following code:
+Each of these fields has an attribute that will be called "value" after you fill the form. It will store the data sent by the user.
+In the change profile feature, which lets the user change his profile details that are stored in the database, we use a form. To make the form, we had to create an object with a constructor (_init_ function). Each of the function attributes is a field in the form. For instance, to get from the user his name, e-mail adress and whether he is an Admin we will use the following code:
 
 ```python
 
@@ -24,10 +24,10 @@ class UserDetailesForm:
 
 
 ```
-Although each field has different input types, it still have two basic arguments.
+Although each field has different input types, it still has two basic arguments.
 
 - name: how the field will look in the form
-- msg: the massage that will be showed to the user whes he taps the field
+- msg: the massage that will be shown to the user whes he taps the field
 
 Some of the field types have additional arguments, for example CheckBoxField has an argument options - a string list which is the options the user can choose from.
 
@@ -57,7 +57,7 @@ The callback function will get self, session, form_activity from type FormActivi
 
 ```
 
-The if statement checks if the user didn't input his name and asks him to do it.
+The "if" statement checks if the user missed input his name and if so asks him to do it.
 
 
 Our feature will look like this:
@@ -65,4 +65,4 @@ Our feature will look like this:
 ![image](https://user-images.githubusercontent.com/82936591/121675914-b5f00300-cabc-11eb-8520-845a0a9bb614.png)
 
 
-When we will press the "send form" button all our details will be saved in the data base
+When we presses the "send form" button all of our details will be saved in the database.
