@@ -1,24 +1,14 @@
 In this page you will get all the previous preperations so you can write your first bot.
 
-</div>
+## Step 1: create a bot
 
-<h2 dir="rtl" align="right"> הצטרפות ל-Gitlab </h2>
+1. Open telegram on your computer using Telegram Web or Telegram Desktop.
 
-<div dir="rtl" align="right">
+2. Search "BotFather" and press on the first option.
 
-כדי לעבוד עם הבוט צריך להצטרף ל-git repository של TalpiBot. ניתן לעשות זאת באמצעות השלבים הבאים:
+3. Press the "/start" command on the lower part of chat (or just send "/start" to him)
 
-**חשוב מאוד להיכנס ל-Gitlab דרך משתמש Gitlab ולא דרך משתמש האימייל שלכם**
-
-1. צרו משתמש Gitlab [כאן](https://gitlab.com/users/sign_up)
-2. מלאו את הפרטים שלכם ואשרו את החשבון דרך האימייל שיישלח אליכם
-3. עדכנו את צוות הבוט אחרי שסיימתם את השלבים, וחכו לאישור מהם לפני שאתם ממשיכים לשלב הבא (מטרת האישור היא לבדוק שקיבלתם הרשאות לגיט).
-
-</div>
-
-<h2 dir="rtl" align="right"> יצירת הבוט הראשון </h2>
-
-<div dir="rtl" align="right">
+4.Now a message like tha one below will be sent to you. Copy the text that 
 
 1. תיכנסו ל-Telegram בדרך שהכי נוחה לכם (אנחנו ממליצים על [Telegram Desktop](https://desktop.telegram.org/) או [Telegram Web](https://web.telegram.org/))
 2. בחיפוש כתבו `BotFather` ותיכנסו לצ'אט הראשון
