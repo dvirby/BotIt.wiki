@@ -1,5 +1,5 @@
 ## Must read
-1. [Install and configure all you need]
+1. [Install and configure all you need](Getting-started)
 2. [Tutorial: build you first bot]
 3. [FAQ]
 
