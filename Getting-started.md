@@ -12,7 +12,7 @@ In this page you will get all the necessary preperations so you can program your
 
 5. Now a message like the one below will be sent to you. Copy the text in red after HTTP API (your text is going to be different, that's okay).
 
-6 . Well done! You created your first bot! Soon you can start coding it.
+6. Well done! You created your first bot! Soon you can start coding it.
 
 ![image](https://user-images.githubusercontent.com/82936591/121774612-d6d35980-cb8b-11eb-80bd-1c0d8ea0982e.png)
 
