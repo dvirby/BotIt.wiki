@@ -1,4 +1,4 @@
-The groups features are used in the bot and we show parts of them here as an example for using the groups API. Before you read this file, you should understand the structure of a feature on ARP (add a link here).
+The groups features are used in the bot and we show parts of them here as an example for using the groups API. Before you read this file, you should understand the structure of a feature on [ARP](ARP).
 
 ## Create a new group
 
