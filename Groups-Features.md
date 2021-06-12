@@ -1,8 +1,8 @@
-The groups features are used in the bot and we show parts of them here as example for using the groups API. Before you read this file, you should understand the structure of a feature on ARP(add a link here)
+The groups features are used in the bot and we show parts of them here as an example for using the groups API. Before you read this file, you should understand the structure of a feature on ARP (add a link here).
 
 ## Create a new group
 
-The "create a new group" feature is shown only to the bot admin, and it helps him create new groups easily through the bot without opening the database. In order to show the feature only to the bot admin, we need to add the following function to the feature:
+The "create a new group" feature is shown only to the bot admin, and it helps him/her create new groups easily through the bot without opening the database. In order to show the feature only to the bot admin, we need to add the following function to the feature:
 
 ```python
 from APIs.OtherAPIs.DatabaseRelated.User.user import User
@@ -10,7 +10,7 @@ from APIs.OtherAPIs.DatabaseRelated.User.user import User
 def is_authorized(self, user: User) -> bool:
     return "bot_admin" in user.role
 ```
-The function checks if the user have "bot_admin" attribute in his role. This attribute is added to his role if he says he is an admin when he registers or changes his profile.
+The function checks if the user has "bot_admin" attribute in his role. This attribute is added to his role if he registers as an admin when he registers or changes his profile.
 
 To create a new group, we send a form to the user.
 
@@ -31,7 +31,7 @@ from APIs.OtherAPIs.DatabaseRelated.Group import groups
 
 ## Manage Groups
 
-The "Manage Groups" feature is shown to group admins and to the bot admin. It helps them changes an existing group detailes through the bot without opening the database. In order to show the feature only to the group's or bot admins, we need to add the following function to the feature:
+The "Manage Groups" feature is shown to group admins and to the bot admin. It helps them change an existing group details through the bot without opening the database. In order to show the feature only to the group's or bot admins, we need to add the following function to the feature:
 
 ```python
 from APIs.OtherAPIs.DatabaseRelated.User.user import User
@@ -40,9 +40,9 @@ def is_authorized(self, user: User) -> bool:
     return "group_admin" in user.role or "bot_admin" in user.role
 ```
 
-The function checks if the user have "bot_admin" or "group_admin" attribute in his role. This attribute is added to his role if he registeres as bot admin or another group admin added him as admin.
+The function checks if the user has "bot_admin" or "group_admin" attribute in his role. This attribute is added to his role if he registeres as bot admin or another group admin added him as admin.
 
-In the feature, we first get all the group that the user is their admin, then ask the user which group he wants to change with a View type button list:
+In the feature, we first get all the groups that the user is their admin, then ask the user which group he wants to change with a View type button list:
 
 ```python
 from APIs.OtherAPIs.DatabaseRelated.Group import groups
@@ -86,7 +86,7 @@ def change_name(self, group, session):
     self.ui.create_text_view(session, "What is the new group name?").draw()
     self.ui.get_text(session, self.newName)
 ```
-It uses the get_text() function to get a new name to the group from the user and then calles the newName() function that saves the new name in the data base.
+It uses the get_text() function to get a new name to the group from the user and then calls the newName() function that saves the new name in the database.
 
 ```python
 def newName(self, session, text):
@@ -96,4 +96,4 @@ def newName(self, session, text):
     self.ui.create_text_view(session, "Name successfully changed").draw()
 ```
 
-Note: The add and remove admins functions are more complicated because we need to check the admin isn't an admin of another group before we add/remove the "group_admin" from his role.
+Note: The add and remove admin functions are more complicated because we need to check that the admin isn't an admin of another group before we add/remove the "group_admin" from his role.
