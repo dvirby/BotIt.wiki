@@ -13,5 +13,16 @@ The function checks if the user have "bot_user" attribute in his role. This attr
 To create a new group, we send a form to the user.
 
 ```python
+from BotFramework.create_group_form import CreateGroupForm
 self.ui.create_form_view(session, CreateGroupForm(), "please insert the following details:", self.func1).draw()
+```
+
+![image](https://user-images.githubusercontent.com/82936591/121767865-abd50f80-cb63-11eb-875c-d6333269d9c0.png)
+
+After the user presses the "send form" button we get all his answeres in the func1() function, and create a new group:
+
+```python
+from APIs.OtherAPIs.DatabaseRelated.Group import groups
+    def func1(self, session: Session, form_activity: FormActivity, form: CreateGroupForm):
+        groups.create_new_group(str(form.groupName.value), str(form.description.value), form.participants.value, [])
 ```
