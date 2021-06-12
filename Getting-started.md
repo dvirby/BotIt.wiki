@@ -1,8 +1,4 @@
-<div dir="rtl" align="right">
-
-בדף זה תמצאו מדריך לכתיבת הבוט הראשון שלכם בטלגרם.
-
-יכול להיות שיש לכם כבר חלק מההורדות או מהמשתמשים שמופיעים כאן, במקרה כזה אפשר לדלג עליהם. המדריך מתאים למחשבי Windows, עם תוכנת PyCharm עליה.
+In this page you will get all the previous preperations so you can write your first bot.
 
 [[_TOC_]]
 
