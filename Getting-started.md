@@ -1,7 +1,5 @@
 In this page you will get all the previous preperations so you can write your first bot.
 
-[[_TOC_]]
-
 </div>
 
 <h2 dir="rtl" align="right"> הצטרפות ל-Gitlab </h2>
