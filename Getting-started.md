@@ -131,4 +131,4 @@ db.createUser(
 
 10. On get_bot_token() function change the string after the return to your bot token that you got from the bot father.
 
-11. You are ready to build your first feature! Create your first feature (add link).
+11. You are ready to build your first feature! [Create your first feature](Create-Your-First-Feature).
