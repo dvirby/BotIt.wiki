@@ -61,11 +61,13 @@ To code our bot we need a proper code software. Our code works only with pyCharm
 
 3. On file explorer, create a new folder. This will be the folder where you will get our API on
 
-
-
 4. Open the folder and then double click on the top right where it shows the folder location.
 
+![image](https://user-images.githubusercontent.com/82936591/121775792-58c68100-cb92-11eb-9980-9f27a9d60a8a.png)
+
 5. Write "cmd" in there and press enter.
+
+
 
 6. Write "git clone " and the url that you copied before in the pop-up window. Press `Enter`
 
