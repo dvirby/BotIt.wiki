@@ -57,3 +57,19 @@ The second way is by an if statement:
 if user in gruop:
    code...
 ```
+
+## Example
+For instace, if we want to send all the users in a specific group, which we call group1, a message we will use the following code:
+
+```python
+from APIs.OtherAPIs.Constraint.UserConstraint.user_constraint import MachzorConstraint, UserConstraint
+
+users = UserConstraint.get_users_with_constraint(MachzorConstraint(User.mahzor))
+#Get all the bot users
+
+for u in users:
+    if u in group1:
+        session = self.ui.create_session("send to group", u)
+        self.ui.create_text_view(session, "you are in group 1").draw()
+
+```
