@@ -1,6 +1,6 @@
 ## Must read
 1. [Install and configure all you need](Getting-started)
-2. [Tutorial: build you first bot]
+2. [Tutorial: build you first feature](Create-your-first-feature)
 3. [FAQ]
 
 # API 
