@@ -21,8 +21,27 @@ In this page you will get all the previous preperations so you can write your fi
 
 To code our bot we need a proper code software. Our code works only with pyCharm 2019. `It doesn't work on other programming software or other versions of PyCharm`.
 
+1. Search "PyCharm" on google and press the first result.
+
+2. Press "DOWNLOAD"
+
+3. On the side, press "Other versions"
+
+4. Scroll down to "Version 2019.1" and download it
+
+5. Well done!
 
 
+## Downloading python 3.8
+`Our API works only with python 3.8 so make sure to have it downloaded before start coding.`
+
+1. Search "Download Python" on google and press the first result
+
+2. Press `ctrl` + `f` and search "python 3.8.0"
+
+3. Press download
+
+4. Scroll down to the buttom and choose "Windows x86-64 executable installer" on windows and "macOS 64-bit installer" on mac
 
 ## Downloading our API
 
