@@ -67,6 +67,7 @@ To code our bot we need a proper code software. Our code works only with pyCharm
 
 5. Write "cmd" in there and press enter.
 
+![image](https://user-images.githubusercontent.com/82936591/121775894-c8d50700-cb92-11eb-994e-cee617313550.png)
 
 
 6. Write "git clone " and the url that you copied before in the pop-up window. Press `Enter`
