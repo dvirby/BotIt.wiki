@@ -5,9 +5,10 @@
 
 # API 
 4. [Table of API and description]
-5. [Basic]
+5. [Basic](Telegram-Basic)
 6. [Advanced]
 7. [Forms](Forms)
+
 # API - Tools
 8. [Google sheets](Google-Sheets)
 9. [Scheduled reminde]
