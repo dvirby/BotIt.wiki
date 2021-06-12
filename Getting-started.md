@@ -57,9 +57,9 @@ MongoDB is the database that our bot uses to save his users details and groups.
 
 ![image](https://user-images.githubusercontent.com/82936591/121780470-1ceae600-cba9-11eb-9aaa-c836118c541f.png)
 
-3. Open the file that was downloaded and install MongoDB as convenient.
+3. Open the file that was downloaded and install MongoDB as you like.
 
-4. After you downloaded it, open the folder in which it was downloaded. Press server > YOUR_VERSION > bin > mongod.exe
+4. After you installed it, open the folder in which it was installed. Press server > YOUR_VERSION > bin > mongod.exe
 
 5. In the same place, press mongo.exe. This will open the command line.
 
