@@ -17,7 +17,7 @@ In this page you will get all the previous preperations so you can write your fi
 ![image](https://user-images.githubusercontent.com/82936591/121774612-d6d35980-cb8b-11eb-80bd-1c0d8ea0982e.png)
 
 
-## Downloading PyCharm 2019
+## Step 2: Download PyCharm 2019
 
 To code our bot we need a proper code software. Our code works only with pyCharm 2019. `It doesn't work on other programming software or other versions of PyCharm`.
 
@@ -32,7 +32,7 @@ To code our bot we need a proper code software. Our code works only with pyCharm
 5. Well done!
 
 
-## Downloading python 3.8
+## Step 3: Download python 3.8
 `Our API works only with python 3.8 so make sure to have it downloaded before start coding.`
 
 1. Search "Download Python" on google and press the first result
@@ -46,7 +46,7 @@ To code our bot we need a proper code software. Our code works only with pyCharm
 5. Open the file you installed and press "Install now"
 
 
-## Downloading our API
+## Step 4: Downloading our API
 
 1. Go to <> Code section in our git
 
