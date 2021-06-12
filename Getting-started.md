@@ -130,18 +130,3 @@ db.createUser(
 9. On get_bot_token() function change the string after the return to your bot token that you got from the bot father.
 
 10. You are ready to build your first feature! Create your first feature (add link)
-
-
-
-1. נוצרה לכם תיקייה בשם TalpiBot בשולחן העבודה שלכם,  פתחו אותה כפרוייקט בתוך PyCharm. כנסו לPyCharm, לאחר מכן File > Open (או ישר open) ואז העתיקו את הכתובת הבאה `C:\Users\t<army_id>\Desktop\TalpiBot` לשורת חיפוש (לא לשכוח לשנות למספר האישי שלכם, וגם למחוק את הסוגריים...) ואז לחצו This Window או ok, במידה ואתם לא על מחשב מתלם שנו את ה-path עד לDesktop בהתאם.
-2. כעת, היכנסו להגדרות (Ctrl+Alt+s) וחפשו בשורת חיפוש Project Interpreter ולחצו אנטר.
-3. לחצו על גלגל השיניים בצד ימין למעלה ואחריו על add.
- ![pic1](uploads/adf3503df9afc383dc1a168283f52c35/pic1.png)
-4. כעת לחצו על Existing environment ואז על השלוש נקודות שמופיעות מתחתיו בצד ימין.
-![pic2](uploads/a93e7be6f8f5f1ac90733034af5ef460/pic2.png)
-5. רשמו `C:\Users\t<army_id>\Desktop\TalpiBot\Virtual_Environments\Scripts\python.exe` בשורת חיפוש (לא לשכוח לשנות למספר האישי שלכם, למחוק גם את הסוגריים...), ולחצו ok, במידה ואתם לא על מחשב מתלם שנו את ה-path עד לDesktop בהתאם. שימו לב שלא בטעות הכנסתם רווח בתחילת השורה (קרה למספר אנשים).
-![pic3](uploads/2dc8508875800858082a582c2dadb215/pic3.png)
-7. כעת לחצו שוב ok ואז apply.
-8. זהו! סיימתם את כל ההתקנות הראשוניות, ברכות. כעת נתחיל לכתוב את הפיצ'ר הראשון שלכם.
-
-</div>
