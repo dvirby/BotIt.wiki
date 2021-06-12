@@ -14,7 +14,7 @@ In this page you will get all the previous preperations so you can write your fi
 
 6.Well done! You created your first bot! soon you can start coding it.
 
-![image](https://user-images.githubusercontent.com/82936591/121774385-f28a3000-cb8a-11eb-9082-4e2213742739.png)
+![image](https://user-images.githubusercontent.com/82936591/121774612-d6d35980-cb8b-11eb-80bd-1c0d8ea0982e.png)
 
 
 </div>
