@@ -8,7 +8,11 @@ In this page you will get all the previous preperations so you can write your fi
 
 3. Press the "/start" command on the lower part of chat (or just send "/start" to him)
 
-4.Now a message like tha one below will be sent to you. Copy the text that 
+4.Send "/newbot" command to the bot and choose a bot name and username (note that the username must end with `bot`)
+
+5.Now a message like tha one below will be sent to you. Copy the text in red after HTTP API (your text is going to be different, its okay)
+
+
 
 1. תיכנסו ל-Telegram בדרך שהכי נוחה לכם (אנחנו ממליצים על [Telegram Desktop](https://desktop.telegram.org/) או [Telegram Web](https://web.telegram.org/))
 2. בחיפוש כתבו `BotFather` ותיכנסו לצ'אט הראשון
