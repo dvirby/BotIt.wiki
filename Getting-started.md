@@ -43,49 +43,24 @@ To code our bot we need a proper code software. Our code works only with pyCharm
 
 4. Scroll down to the buttom and choose "Windows x86-64 executable installer" on windows and "macOS 64-bit installer" on mac
 
+5. Open the file you installed and press "Install now"
+
+
 ## Downloading our API
 
+1. Go to <> Code section in oue git
 
+2. Press Code and then copy the url it gives you
 
-1. הורידו את קובץ ה-bat של ההתקנה [מכאן](https://gitlab.com/avichayrad.39.talpiot/TalpiBot/-/blob/master/GettingStarted/install_talpitbot_dev_kit.bat) (כפתור ההורדה נמצא מימין למעלה). אם הדפדפן שואל אתכם אם אתם בטוחים שאתם רוצים להוריד את הקובץ, אתם בטוחים.
-2. כנסו לתיקייה שהקובץ נמצא בה.
-3. העתיקו את הקובץ ל-Desktop שלכם.
-3. הריצו אותו כ-admin (קליק ימני > run as administrator). Windows עלול לצעוק עליכם אבל תאשרו בכל זאת.
-4. אם מופיע לכם מסך כחול, לחצו על more info ואז על run anyway.
-5. במידה והסקריפט מבקש מכם לעדכן את פייתון או להוריד גיט, עשו זאת עכשיו (יש מדריך להתקנות האלה בהמשך העמוד).
-6. כעת הסקריפט יבקש מכם להכניס את שם הפיצ'ר שלכם,                                               הכניסו
- `<feature>_<your_name>`, לאחר מכן הוא יבקש מכם את ה-token. העתיקו את ה-token שקיבלתם מ-`BotFather` (טיפ: בשביל להדביק לתוך ה-cmd לחצו על מקש ימני).
-7. כעת הסקריפט רץ ומוריד לכם את כל הדברים (לא לפחד מהמסך השחור שמופיע). באמצע הוא נראה כאילו הוא נתקע לפעמים – לא לדגאוג, כשהוא יסיים הוא יודיע לכם על זה (עשויי לקחת כמה דקות).
+3. On file explorer, create a new folder. This will be the folder where you will get our API on
 
+4. Open the folder and then double click on the top right where it shows the folder location.
 
-<h2 dir="rtl" align="right"> הורדות השלמה </h2>
+5. Write "cmd" in there and press enter.
 
-<div dir="rtl" align="right">
-חלק זה רלוונטי אם הסקריפט שהרצתם ביקש מכם להתקין Python או Git.
-</div>
+6. Write "git clone " and the url that you copied before in the pop-up window. Press `Enter`
 
-<h3 dir="rtl" align="right"> עדכון גרסת Python </h3>
-
-<div dir="rtl" align="right">
-
-1. היכנסו ל[אתר ההורדות של פייתון](https://www.python.org/downloads/release/python-380/)
-2. גללו למטה עד שאתם מגיעים לטבלה עם כותרת Files.
-3. לחצו על `Windows x86-64 executable installer`.
-4. פתחו את הקובץ שהורדתם ולחצו על `Install Now`.
-
-</div>
-
-<h3 dir="rtl" align="right"> הורדת Git </h3>
-
-<div dir="rtl" align="right">
-
-1. הורידו מ[האתר של גיט](https://git-scm.com/download/win)
-
-2. אם ההורדה לא התחילה אוטומטית בחרו באפשרות הראשונה (`64-bit Git for Windows Setup`)
-
-3. פתחו את הקובץ שירד ולחצו על `Install Now` ועל `Next` עד שזה יסיים את ההתקנה
-
-</div>
+7. Congratulations! You have our API in your folder!
 
 
 <h2 dir="rtl" align="right"> קונפיגורציה ל-PyCharm </h2>
