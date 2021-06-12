@@ -46,7 +46,17 @@ To code our bot we need a proper code software. Our code works only with pyCharm
 5. Open the file you installed and press "Install now"
 
 
-## Step 4: Downloading our API
+
+## Step 4: Downloading MongoDB
+
+MongoDB is the database that our bot uses to save his users detailes and groups
+
+1. On google search "download mongodb" and press the first result.
+
+2. On the right press download (the version doesn't matter).
+
+
+## Step 5: Downloading our API
 
 1. Go to <> Code section in our git
 
@@ -78,6 +88,18 @@ To code our bot we need a proper code software. Our code works only with pyCharm
 
 
 ## Configure python
+
+1. Open PyCharm. On the top left press file open and open the folder (named BotIt) that you downloaded in the previous step.
+
+2. Open the main.py file and wait some time. On to of the screen you will see a yellow rectangle which says you need to install requirments. Press "install requirments".
+
+3. After all the requirements will be downloaded, on the up of the screen press "add configuration". 
+
+4. Click on python interpreter and then show all
+
+5. Press the one with python 3.8 and BotIt
+
+6. double press `shift` on your keyboard and search "settings"
 
 1. נוצרה לכם תיקייה בשם TalpiBot בשולחן העבודה שלכם,  פתחו אותה כפרוייקט בתוך PyCharm. כנסו לPyCharm, לאחר מכן File > Open (או ישר open) ואז העתיקו את הכתובת הבאה `C:\Users\t<army_id>\Desktop\TalpiBot` לשורת חיפוש (לא לשכוח לשנות למספר האישי שלכם, וגם למחוק את הסוגריים...) ואז לחצו This Window או ok, במידה ואתם לא על מחשב מתלם שנו את ה-path עד לDesktop בהתאם.
 2. כעת, היכנסו להגדרות (Ctrl+Alt+s) וחפשו בשורת חיפוש Project Interpreter ולחצו אנטר.
