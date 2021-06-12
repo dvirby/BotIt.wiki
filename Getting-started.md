@@ -16,8 +16,6 @@ In this page you will get all the previous preperations so you can write your fi
 
 ![image](https://user-images.githubusercontent.com/82936591/121774385-f28a3000-cb8a-11eb-9082-4e2213742739.png)
 
-![BotFather](uploads/ea88efbb58183a9c1c1f2464c15512ae/BotFather.jpeg)
-
 
 </div>
 
