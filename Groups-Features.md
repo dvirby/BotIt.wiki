@@ -88,10 +88,12 @@ def change_name(self, group, session):
 ```
 It uses the get_text() function to get a new name to the group from the user and then calles the newName() function that saves the new name in the data base.
 
+```python
 def newName(self, session, text):
     global group2
     group2.name = text
     group2.save()
     self.ui.create_text_view(session, "Name successfully changed").draw()
+```
 
 Note: The add and remove admins functions are more complicated because we need to check the admin isn't an admin of another group before we add/remove the "group_admin" from his role.
