@@ -21,7 +21,7 @@
 15. [ARP](arp)
 16. [Library](feature_library)
 17. [Washing machine]
-18. [Groups]
+18. [Groups](Groups-Features)
 
 # Database
 19. [Why use DB?]
