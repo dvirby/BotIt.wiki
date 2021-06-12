@@ -57,8 +57,11 @@ To code our bot we need a proper code software. Our code works only with pyCharm
 
 ![image](https://user-images.githubusercontent.com/82936591/121775665-b27a7b80-cb91-11eb-953a-f2dd872e658a.png)
 
+![image](https://user-images.githubusercontent.com/82936591/121775697-db9b0c00-cb91-11eb-8089-38cfd220ae5e.png)
 
 3. On file explorer, create a new folder. This will be the folder where you will get our API on
+
+
 
 4. Open the folder and then double click on the top right where it shows the folder location.
 
