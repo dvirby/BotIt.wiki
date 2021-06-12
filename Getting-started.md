@@ -55,6 +55,28 @@ MongoDB is the database that our bot uses to save his users detailes and groups
 
 2. On the right press download (the version doesn't matter).
 
+![image](https://user-images.githubusercontent.com/82936591/121780470-1ceae600-cba9-11eb-9aaa-c836118c541f.png)
+
+3. Open the file that was downloaded and download mongo db as you want.
+
+4. After you downloaded it, open the folder in which it is downloaded. Press server > YOUR_VERSION > bin > mongod.exe
+
+5. In the same place, press mongo.exe. This will open the command line.
+
+6. In the command line paste the following code, but with your name and password:
+
+```
+db.createUser(
+  {
+    user: "YOUR_NAME",
+    pwd: "YOUR_PASSWORD",
+    roles: [ { role: "userAdminAnyDatabase", db: "admin" } ]
+  }
+)
+
+```
+
+7. Remember these detailes, you will need them later.
 
 ## Step 5: Downloading our API
 
@@ -99,7 +121,17 @@ MongoDB is the database that our bot uses to save his users detailes and groups
 
 5. Press the one with python 3.8 and BotIt
 
-6. double press `shift` on your keyboard and search "settings"
+6. Press apply
+
+7. double press `shift` on your keyboard and search "settings"
+
+8. On the get_credentials() function, change the user name and password to your mongoDB username and password.
+
+9. On get_bot_token() function change the string after the return to your bot token that you got from the bot father.
+
+10. You are ready to build your first feature! Create your first feature (add link)
+
+
 
 1. נוצרה לכם תיקייה בשם TalpiBot בשולחן העבודה שלכם,  פתחו אותה כפרוייקט בתוך PyCharm. כנסו לPyCharm, לאחר מכן File > Open (או ישר open) ואז העתיקו את הכתובת הבאה `C:\Users\t<army_id>\Desktop\TalpiBot` לשורת חיפוש (לא לשכוח לשנות למספר האישי שלכם, וגם למחוק את הסוגריים...) ואז לחצו This Window או ok, במידה ואתם לא על מחשב מתלם שנו את ה-path עד לDesktop בהתאם.
 2. כעת, היכנסו להגדרות (Ctrl+Alt+s) וחפשו בשורת חיפוש Project Interpreter ולחצו אנטר.
