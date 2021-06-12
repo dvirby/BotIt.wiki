@@ -12,15 +12,8 @@ In this page you will get all the previous preperations so you can write your fi
 
 5.Now a message like tha one below will be sent to you. Copy the text in red after HTTP API (your text is going to be different, its okay)
 
+6.Well done! You created your first bot! soon you can start coding it.
 
-
-1. תיכנסו ל-Telegram בדרך שהכי נוחה לכם (אנחנו ממליצים על [Telegram Desktop](https://desktop.telegram.org/) או [Telegram Web](https://web.telegram.org/))
-2. בחיפוש כתבו `BotFather` ותיכנסו לצ'אט הראשון
-3. לחצו על הפקודה `start/` שמופיעה בתחתית הצא'ט
-4. לאחר מכן שלחו הודעה עם הפקודה `newbot/` ובחרו שם ושם משתמש לבוט שלכם (שימו לב ששם המשתמש חייב להגמר ב-`bot`)
-5. כעת תישלח אליכם הודעה דומה לתמונה שמופיעה למטה. תדאגו להעתיק את הטקסט שמופיע אצלכם ישר אחרי המילים HTTP API (אצלכם הוא יהיה שונה, לא להיבהל).
-זהו ה-token שלכם, תצטרכו אותו בהמשך המדריך.
-6. ברכות, סיימתם!
 ![BotFather](uploads/ea88efbb58183a9c1c1f2464c15512ae/BotFather.jpeg)
 
 
