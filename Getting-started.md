@@ -8,20 +8,25 @@ In this page you will get all the previous preperations so you can write your fi
 
 3. Press the "/start" command on the lower part of chat (or just send "/start" to him)
 
-4.Send "/newbot" command to the bot and choose a bot name and username (note that the username must end with `bot`)
+4. Send "/newbot" command to the bot and choose a bot name and username (note that the username must end with `bot`)
 
-5.Now a message like tha one below will be sent to you. Copy the text in red after HTTP API (your text is going to be different, its okay)
+5. Now a message like tha one below will be sent to you. Copy the text in red after HTTP API (your text is going to be different, its okay)
 
-6.Well done! You created your first bot! soon you can start coding it.
+6 .Well done! You created your first bot! soon you can start coding it.
 
 ![image](https://user-images.githubusercontent.com/82936591/121774612-d6d35980-cb8b-11eb-80bd-1c0d8ea0982e.png)
 
 
-</div>
+## Downloading PyCharm 2019
 
-<h2 dir="rtl" align="right"> הורדת ה-API שלנו </h2>
+To code our bot we need a proper code software. Our code works only with pyCharm 2019. `It doesn't work on other programming software or other versions of PyCharm`.
 
-<div dir="rtl" align="right">
+
+
+
+## Downloading our API
+
+
 
 1. הורידו את קובץ ה-bat של ההתקנה [מכאן](https://gitlab.com/avichayrad.39.talpiot/TalpiBot/-/blob/master/GettingStarted/install_talpitbot_dev_kit.bat) (כפתור ההורדה נמצא מימין למעלה). אם הדפדפן שואל אתכם אם אתם בטוחים שאתם רוצים להוריד את הקובץ, אתם בטוחים.
 2. כנסו לתיקייה שהקובץ נמצא בה.
@@ -33,7 +38,6 @@ In this page you will get all the previous preperations so you can write your fi
  `<feature>_<your_name>`, לאחר מכן הוא יבקש מכם את ה-token. העתיקו את ה-token שקיבלתם מ-`BotFather` (טיפ: בשביל להדביק לתוך ה-cmd לחצו על מקש ימני).
 7. כעת הסקריפט רץ ומוריד לכם את כל הדברים (לא לפחד מהמסך השחור שמופיע). באמצע הוא נראה כאילו הוא נתקע לפעמים – לא לדגאוג, כשהוא יסיים הוא יודיע לכם על זה (עשויי לקחת כמה דקות).
 
-</div>
 
 <h2 dir="rtl" align="right"> הורדות השלמה </h2>
 
