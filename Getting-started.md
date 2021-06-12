@@ -72,6 +72,8 @@ To code our bot we need a proper code software. Our code works only with pyCharm
 
 6. Write "git clone " and the url that you copied before in the pop-up window. Press `Enter`
 
+![image](https://user-images.githubusercontent.com/82936591/121775931-fcb02c80-cb92-11eb-9793-21ebf3ed47eb.png)
+
 7. Congratulations! You have our API in your folder!
 
 
