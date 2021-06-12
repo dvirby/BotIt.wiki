@@ -48,7 +48,10 @@ To code our bot we need a proper code software. Our code works only with pyCharm
 
 ## Downloading our API
 
-1. Go to <> Code section in oue git
+1. Go to <> Code section in our git
+
+![image](https://user-images.githubusercontent.com/82936591/121775598-68919580-cb91-11eb-8073-079e209437bd.png)
+
 
 2. Press Code and then copy the url it gives you
 
