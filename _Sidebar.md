@@ -25,7 +25,7 @@
 18. [Groups](Groups-Features)
 
 # Database
-19. [Why use DB?](Why-use-mongoDB?)
+19. [Why use DB?](Why-use-mongoDB-?)
 20. [Object]
 21. [Fields]
 22. [Save and get from the db]
