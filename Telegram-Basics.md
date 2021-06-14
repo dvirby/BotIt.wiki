@@ -70,7 +70,7 @@ self.ui.create_button_group_view(session, "What do you want to do?", buttons).dr
 self.ui.create_text_view(session, "You pressed a button!").draw()
 ```
 
-The "You pressed a button" message will be sent immediately after the button list. It will not wait for the user to press a button! In order to make the message be sent only after the user presses a buton, it needs to be in a seperate function, like shown before.
+The "You pressed a button" message will be sent immediately after the button list. It will not wait for the user to press a button! In order to make the message be sent only after the user presses a buton.
 
 
 ## Create button and examples
@@ -126,6 +126,7 @@ buttons.append(self.ui.create_button_view("Subtract admins", lambda s: self.subt
 
 self.ui.create_button_group_view(session, "What do you want to do?", buttons).draw()
 ```
+Note that in this case lambda is a function that gets only session, but it calls to another function that gets more parameters.
 
 Good example for insert value to lambda.
 `Pay attention`
@@ -144,7 +145,6 @@ all the lambda give the last value in the array, and don't different mode value.
             buttons.append(self.ui.create_button_view(mode, lambda s, value=mode:self.create_holding(session, value, name)))
         self.ui.create_button_group_view(session, "Choose mode", buttons).draw()
 ```
-Note that in this case lambda is a function that gets only session, but it calls to another function that gets more parameters.
 
 
 ## Send an image
