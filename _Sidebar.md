@@ -6,7 +6,7 @@
 # API 
 4. [Table of API and description]
 5. [Basic](Telegram-Basics)
-6. [Advanced]
+6. [Advanced](Telegram-Advanced)
 7. [Forms](Forms)
 
 # API - Tools
