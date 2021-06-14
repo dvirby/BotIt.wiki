@@ -3,7 +3,7 @@
 2. [Tutorial: build you first feature](Create-your-first-feature)
 3. [FAQ]
 
-# API 
+# API - Components
 4. [Table of API and description]
 5. [Basic](Telegram-Basics)
 6. [Advanced](Telegram-Advanced)
