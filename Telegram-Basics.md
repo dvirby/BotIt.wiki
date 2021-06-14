@@ -128,24 +128,25 @@ self.ui.create_button_group_view(session, "What do you want to do?", buttons).dr
 ```
 Note that in this case lambda is a function that gets only session, but it calls to another function that gets more parameters.
 
-Good example for insert value to lambda.
+Good example that taken from `washing_machine` feature for insert value to lambda.
+
+
+```python
+def choose_mode(self,  session: Session,name):
+    """choose washing machine mode method"""
+    self.ui.clear(session)
+    buttons = []
+    for mode in modes.keys():
+        buttons.append(self.ui.create_button_view(mode, lambda s, value=mode:self.create_holding(session, value, name)))
+    self.ui.create_button_group_view(session, "Choose mode", buttons).draw()
+```
+
 `Pay attention`
 if you replace 
 `lambda s, value=mode:self.create_holding(session, value, name))`
 In:
 `lambda s: self.create_holding(session, mode, name))`
 all the lambda give the last value in the array, and don't different mode value.
-
-```python
-    def choose_mode(self,  session: Session,name):
-        """choose washing machine mode method"""
-        self.ui.clear(session)
-        buttons = []
-        for mode in modes.keys():
-            buttons.append(self.ui.create_button_view(mode, lambda s, value=mode:self.create_holding(session, value, name)))
-        self.ui.create_button_group_view(session, "Choose mode", buttons).draw()
-```
-
 
 ## Send an image
 
