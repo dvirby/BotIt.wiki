@@ -95,8 +95,8 @@ buttons = [ #link to other bot
              self.ui.create_button_view("gif", lambda s: self.ui.clear(session), "https://dontasktoask.com/")]
 self.ui.create_button_group_view(session, "URL buttons", buttons).draw()
 ```
-###Important:
-##How to use lambda?
+`Important:`
+## How to use lambda?
 Let's see more examples, the following code is taken from the manage groups feature. It sends a button list to the user asking him what detail he wants to change in the group:
 
 ```python
@@ -142,10 +142,13 @@ def choose_mode(self,  session: Session,name):
 ```
 
 `Pay attention`
+
 if you replace 
 `lambda s, value=mode:self.create_holding(session, value, name))`
+
 In:
 `lambda s: self.create_holding(session, mode, name))`
+
 all the lambda give the last value in the array, and don't different mode value.
 
 ## Send an image
