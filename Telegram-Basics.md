@@ -91,13 +91,15 @@ For instance, the following code is taken from the beta URLs feature. It sends a
 ```python
 buttons = [ #link to other bot
             self.ui.create_button_view("skeddy", lambda s: self.ui.clear(session), "https://t.me/skeddy"),
-             #link to website
-             self.ui.create_button_view("gif", lambda s: self.ui.clear(session), "https://dontasktoask.com/")]
+            #link to website
+            self.ui.create_button_view("gif", lambda s: self.ui.clear(session), "https://dontasktoask.com/"),
+            #clear the session
+            self.ui.create_button_view("Cancel", lambda s: self.ui.clear(session))]
 self.ui.create_button_group_view(session, "URL buttons", buttons).draw()
 ```
 
 ## How to use lambda?
-Let's see more examples, the following code is taken from the manage groups feature. It sends a button list to the user asking him what detail he wants to change in the group:
+The following code is taken from the manage groups feature. It sends a button list to the user asking him what detail he wants to change in the group:
 
 ```python
 buttons = []
