@@ -1,52 +1,39 @@
 
-<h2 dir="rtl" align="right"> הפיצ'ר הראשון </h2>
+## Build your first feature
 
-<div dir="rtl" align="right">
 
-כעת נכתוב את הפיצ'ר הראשון שלנו - המשתמש מכניס טקסט כלשהו לבוט, ולאחר מכן הבוט שולח את אותה הודעה למשתמש.
-1. הכנסו לקובץ `Features/<feature>-<your_name>/UI/<feature>-<your_name>`.
-2. תחילה, שנו את השם של המחלקה ל-`<feature>-<your_name>`.
-3. כעת נכתוב את הלוגיקה עצמה, בתוך פונקציית ה-main נרשום:
-</div>
+Lets write our first feature - the user sends a text message to the bot, and the bot sends the same message back to the user
+
+1. Enter `Features/<feature>-<your_name>/UI/<feature>-<your_name>` file.
+2. First, change the class name to: `<feature>-<your_name>`.
+3. Now we will write the logic, inside the main() function:
 
 ```python
-self.ui.create_text_view(session, "איזו הודעה לשלוח?").draw()
+self.ui.create_text_view(session, "What message to send?").draw()
 self.ui.get_text(session, self.send_text_back_to_usr)
 ```
 
-<div dir="rtl" align="right">
+You don't need to understand what is 'sessio' - it will be on every function connected with communication with the user.
 
-אתם לא צריכים להבין מה זה `session` - הוא תמיד יופיע בכל פונקציה שאנחנו מספקים לכם.
+The send_text_back_to_user argument is the function that will be called after we get input from the user. It will get the user's input as 'str'.
 
-הארגומנט `send_text_back_to_usr` הוא הפונקציה שתיקרא אחרי שנקבל קלט מהמשתמש, והיא תקבל כקלט את התגובה של המשתמש כ-`str`)
-
-4. כעת ניצור את הפונקציה ש-`get_text` קוראת לה. החתימה שלה תהיה
-
-</div>
+4.Now let's make the function that get_text() is calling. It will look like this:
 
 ```python
 def send_text_back_to_usr (self, session, usr_string)
 ```
 
-<div dir="rtl" align="right">
+Where did the third variable came from? The function 'get_text' will call that function, when 'usr_string' is the text the user sent.
 
-מאיפה הגיע המשתנה השלישי? הפונקציה `get_text` תיקרא לפונקציה הזאת, כאשר `usr_string` זה הטקסט שהמשתמש שלח.
-
-5. כעת כל שנשאר לנו זה לגרום לפונקציה לשלוח טקסט שוב עם הערך שהיא קיבלה מהמשתמש. גוף הפונקצייה:
-</div>
+5.Now we just need to make the function send a text message with the text it got from the user. The function's body:
 
 ```python
 self.ui.create_text_view(session, usr_string).draw()
 ```
 
-<div dir="rtl" align="right">
-
+We finised coding! We just need to run the code. 
 סיימנו לכתוב! נשאר רק להריץ.
 
-6. פתחו את הקובץ Main/main והריצו אותו ב-PyCharm (יכול להיות שלאורך הריצה יופיעו לכם הודעות באדום, זה בסדר, כל עוד הקוד לא קורס זה עובד.)
-7. בטלגרם, היכנסו לשיחה עם הבוט שלכם (השם שלו זה השם שבחרתם באחד החלקים הקודמים), שלחו "list/" ואז לחצו על האופציה הראשונה.
-8. זהו!!! מזל טוב, למה זה עובד? ה-token שהכנסתם בהתחלה (זוכרים אותו?) גורם לכך שהבוט הזה ספציפית יתנהג לפי הקוד פייתון שאתם רשמתם. 
-9. מוזמנים לעיין ב[מדריך](https://gitlab.com/avichayrad.39.talpiot/TalpiBot/-/wikis/home) שמסביר על כל היכולות של הבוט.
-
-
-</div>
+6.Open the file main.py and run it on Pycharm ( maybe some red messages will be shown to you while running. It's fine if the code works)
+7. On telegram, get in to the chat with your bot, send '/list' and choose the first option.
+8. Congratulations! Why is this working? The bot-token you wrote in the beginning makes the bot to act as you proggrammed it.
