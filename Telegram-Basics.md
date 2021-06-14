@@ -52,7 +52,26 @@ msg.draw()
 | text | The text of the text message that will be sent above the buttons | 
 | buttons | A list of buttons created by self.ui.create_button_view() | 
 
-**Note:** in the next section will be more deep explain and example of buttons list.
+**Note:** in the next section will be more explain and example about button and specifically buttons list.
+
+
+`important!` creating and sending button list doesn't stop your code. For example, the following code won't work:
+
+```python
+buttons = []
+buttons.append(self.ui.create_button_view("Change group name", lambda s: self.change_name(group)))
+buttons.append(self.ui.create_button_view("Change group description", lambda s: self.change_description(group)))
+buttons.append(self.ui.create_button_view("Add participants", lambda s: self.add_participants(group)))
+buttons.append(self.ui.create_button_view("Subtract participants", lambda s: self.subtract_participants(group)))
+buttons.append(self.ui.create_button_view("Add admins", lambda s: self.add_admins(group)))
+buttons.append(self.ui.create_button_view("Subtract admins", lambda s: self.subtract_admins(group)))
+
+self.ui.create_button_group_view(session, "What do you want to do?", buttons).draw()
+self.ui.create_text_view(session, "You pressed a button!").draw()
+```
+
+The "You pressed a button" message will be sent immediately after the button list. It will not wait for the user to press a button! In order to make the message be sent only after the user presses a buton, it needs to be in a seperate function, like shown before.
+
 
 ## Create button and examples
 
@@ -70,13 +89,15 @@ self.ui.create_button_view(title, func_to_call, url)
 
 For instance, the following code is taken from the beta URLs feature. It sends a button list to the user that each button referenced to different kind of URL.
 ```python
-buttons = [self.ui.create_button_view("skeddy", lambda s: self.ui.clear(session), "https://t.me/skeddy"), #link to other bot
-           self.ui.create_button_view("gif", lambda s: self.ui.clear(session), "https://dontasktoask.com/") #link to website
-           ]
+buttons = [ #link to other bot
+            self.ui.create_button_view("skeddy", lambda s: self.ui.clear(session), "https://t.me/skeddy"),
+             #link to website
+             self.ui.create_button_view("gif", lambda s: self.ui.clear(session), "https://dontasktoask.com/")]
 self.ui.create_button_group_view(session, "URL buttons", buttons).draw()
 ```
-
-Let's see more example, the following code is taken from the manage groups feature. It sends a button list to the user asking him what detail he wants to change in the group:
+###`Important:`
+##How to use lambda?
+Let's see more examples, the following code is taken from the manage groups feature. It sends a button list to the user asking him what detail he wants to change in the group:
 
 ```python
 buttons = []
@@ -106,30 +127,24 @@ buttons.append(self.ui.create_button_view("Subtract admins", lambda s: self.subt
 self.ui.create_button_group_view(session, "What do you want to do?", buttons).draw()
 ```
 
-Note that in this case lambda is a function that gets only session, but it calls to another function that gets more parameters.
-
-`important!` creating and sending button list doesn't stop your code. For example, the following code won't work:
+Good example for insert value to lambda.
+`Pay attention`
+if you replace 
+`lambda s, value=mode:self.create_holding(session, value, name))`
+In:
+`lambda s: self.create_holding(session, mode, name))`
+all the lambda give the last value in the array, and don't different mode value.
 
 ```python
-buttons = []
-buttons.append(self.ui.create_button_view("Change group name", lambda s: self.change_name(group)))
-buttons.append(self.ui.create_button_view("Change group description", lambda s: self.change_description(group)))
-buttons.append(self.ui.create_button_view("Add participants", lambda s: self.add_participants(group)))
-buttons.append(self.ui.create_button_view("Subtract participants", lambda s: self.subtract_participants(group)))
-buttons.append(self.ui.create_button_view("Add admins", lambda s: self.add_admins(group)))
-buttons.append(self.ui.create_button_view("Subtract admins", lambda s: self.subtract_admins(group)))
-
-self.ui.create_button_group_view(session, "What do you want to do?", buttons).draw()
-self.ui.create_text_view(session, "You pressed a button!").draw()
+    def choose_mode(self,  session: Session,name):
+        """choose washing machine mode method"""
+        self.ui.clear(session)
+        buttons = []
+        for mode in modes.keys():
+            buttons.append(self.ui.create_button_view(mode, lambda s, value=mode:self.create_holding(session, value, name)))
+        self.ui.create_button_group_view(session, "Choose mode", buttons).draw()
 ```
-
-The "You pressed a button" message will be sent immediately after the button list. It will not wait for the user to press a button! In order to make the message be sent only after the user presses a buton, it needs to be in a seperate function, like shown before.
-
-
-
-
-
-
+Note that in this case lambda is a function that gets only session, but it calls to another function that gets more parameters.
 
 
 ## Send an image
