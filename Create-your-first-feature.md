@@ -32,7 +32,6 @@ self.ui.create_text_view(session, usr_string).draw()
 ```
 
 We finised coding! We just need to run the code. 
-סיימנו לכתוב! נשאר רק להריץ.
 
 6.Open the file main.py and run it on Pycharm ( maybe some red messages will be shown to you while running. It's fine if the code works)
 7. On telegram, get in to the chat with your bot, send '/list' and choose the first option.
