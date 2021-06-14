@@ -38,7 +38,7 @@ To show our form, we will import the form object and use the ui.create_form_view
 ```python
 from BotFramework.user_detailes_form import UserDetailesForm
 
-self.ui.create_form_view(session, UserDetailesForm(), "please insert the following details:", self.func1).draw()
+self.ui.create_form_view(session, UserDetailesForm(), "please insert the following details:", self.save_to_db).draw()
 
 ```
 
@@ -48,7 +48,7 @@ The callback function will get self, session, form_activity from type FormActivi
 
 ```python
 
- def func1(self, session: Session, form_activity: FormActivity, form: UserDetailesForm):
+ def save_to_db(self, session: Session, form_activity: FormActivity, form: UserDetailesForm):
         user.name = form.name.value
         
         if user.name == None:
