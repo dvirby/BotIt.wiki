@@ -26,7 +26,7 @@
 
 # Database
 19. [Why use DB?](Why-use-DB?)
-20. [Object]
+20. [Object](Object)
 21. [Fields]
 22. [Save and get from the db]
 
