@@ -28,7 +28,7 @@
 19. [Why use DB?](Why-use-DB?)
 20. [Object](Object)
 21. [Fields]
-22. [Make changes and access to DB](Make changes and access to DB)
+22. [Make changes and access to DB](Make-changes-and-access-to-DB)
 
 # System description- Architecture of the project
 23. [Explanation of the terms]
