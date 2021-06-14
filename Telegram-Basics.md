@@ -32,7 +32,7 @@ msg.draw()
 You can write these two actions in one line. For instance, if you want to send the word "hello" to the user, you can use the following code:
 
 ```python
-self.ui.create_text_view(session, "שלום").draw()
+self.ui.create_text_view(session, "Hello world").draw()
 ```
 
 ## Send a button list
@@ -52,18 +52,31 @@ msg.draw()
 | text | The text of the text message that will be sent above the buttons | 
 | buttons | A list of buttons created by self.ui.create_button_view() | 
 
+
+## Create button
+
 Creating buttons for the button list is made by the self.ui.create_button_view() function:
 
 ```python
-self.ui.create_button_view(title, func_to_call)
+self.ui.create_button_view(title, func_to_call, url)
 ```
 
 | parameter | explanation |
 | ------ | ------ |
-| func_to_call | The function that will be called when the user taps the button. It usually gets only the session object but can get more variables if it's lambda |
 | title | The text on the button |
+| func_to_call | The function that will be called when the user taps the button. It usually gets only the session object but can get more variables if it's lambda |
+| URL (optional)| The URL that the button referenced to |
 
-For instance, the following code is taken from the manage groups feature. It sends a button list to the user asking him what deatil he wants to change in the group:
+For instance, the following code is taken from the beta URLs feature. It sends a button list to the user that each button referenced to different kind of URL.
+'''python
+buttons = [self.ui.create_button_view("skeddy", lambda s: self.ui.clear(session), "https://t.me/skeddy"), #link to other bot
+           self.ui.create_button_view("gif", lambda s: self.ui.clear(session), "https://dontasktoask.com/") #link to website
+           ]
+
+self.ui.create_button_group_view(session, "URL buttons", buttons).draw()
+'''
+
+Let's see more example, the following code is taken from the manage groups feature. It sends a button list to the user asking him what detail he wants to change in the group:
 
 ```python
 buttons = []
@@ -111,6 +124,12 @@ self.ui.create_text_view(session, "You pressed a button!").draw()
 ```
 
 The "You pressed a button" message will be sent immediately after the button list. It will not wait for the user to press a button! In order to make the message be sent only after the user presses a buton, it needs to be in a seperate function, like shown before.
+
+
+
+
+
+
 
 
 ## Send an image
