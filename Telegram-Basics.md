@@ -63,26 +63,34 @@ self.ui.create_button_view(title, func_to_call)
 | func_to_call | The function that will be called when the user taps the button. It usually gets only the session object but can get more variables if it's lambda |
 | title | The text on the button |
 
-For instance, the following code is taken from the corona virus updates feature. It sends a button list to the user asking him if he wants to see information about all the countries or about a specific country:
+For instance, the following code is taken from the manage groups feature. It sends a button list to the user asking him what deatil he wants to change in the group:
 
 ```python
 buttons = []
-buttons.append(self.ui.create_button_view("information about all the countries", self.print_all_country_data))
-buttons.append(self.ui.create_button_view("choose a specific country", self.get_specific_country_name))
+buttons.append(self.ui.create_button_view("Change group name", self.change_name))
+buttons.append(self.ui.create_button_view("Change group description", self.change_description))
+buttons.append(self.ui.create_button_view("Add participants", self.add_participants))
+buttons.append(self.ui.create_button_view("Subtract participants", self.subtract_participants))
+buttons.append(self.ui.create_button_view("Add admins", self.add_admins))
+buttons.append(self.ui.create_button_view("Subtract admins", self.subtract_admins))
 
-self.ui.create_button_group_view(session, "What would you like to see?", buttons).draw()
+self.ui.create_button_group_view(session, "What do you want to do?", buttons).draw()
 ```
 
-What happens if we want to deliver more information when the button is pressed, like what is the name of the country that was clicked upon? In this case we use lambda.
+What happens if we want to deliver more information when the button is pressed, like a specific group object? In this case we use lambda.
 
-If we want that get_specific_country_name() function will get a coutry name, we will use lambda like this:
+If we want that the called function will get a group object, we will use lambda like this:
 
 ```python
 buttons = []
-buttons.append(self.ui.create_button_view("information about Germany", lambda s: self.get_specific_country_name(s, "germany")))
-buttons.append(self.ui.create_button_view("information about Isreal", lambda s: self.get_specific_country_name(s, "israel")))
+buttons.append(self.ui.create_button_view("Change group name", lambda s: self.change_name(group)))
+buttons.append(self.ui.create_button_view("Change group description", lambda s: self.change_description(group)))
+buttons.append(self.ui.create_button_view("Add participants", lambda s: self.add_participants(group)))
+buttons.append(self.ui.create_button_view("Subtract participants", lambda s: self.subtract_participants(group)))
+buttons.append(self.ui.create_button_view("Add admins", lambda s: self.add_admins(group)))
+buttons.append(self.ui.create_button_view("Subtract admins", lambda s: self.subtract_admins(group)))
 
-self.ui.create_button_group_view(session, "what whould you like to see?", buttons).draw()
+self.ui.create_button_group_view(session, "What do you want to do?", buttons).draw()
 ```
 
 Note that in this case lambda is a function that gets only session, but it calls to another function that gets more parameters.
@@ -91,10 +99,14 @@ Note that in this case lambda is a function that gets only session, but it calls
 
 ```python
 buttons = []
-buttons.append(self.ui.create_button_view("information about Germany", lambda s: self.print_all_country_data(s, "germany")))
-buttons.append(self.ui.create_button_view("information about Isreal", lambda s: self.get_specific_country_name(s, "israel")))
+buttons.append(self.ui.create_button_view("Change group name", lambda s: self.change_name(group)))
+buttons.append(self.ui.create_button_view("Change group description", lambda s: self.change_description(group)))
+buttons.append(self.ui.create_button_view("Add participants", lambda s: self.add_participants(group)))
+buttons.append(self.ui.create_button_view("Subtract participants", lambda s: self.subtract_participants(group)))
+buttons.append(self.ui.create_button_view("Add admins", lambda s: self.add_admins(group)))
+buttons.append(self.ui.create_button_view("Subtract admins", lambda s: self.subtract_admins(group)))
 
-self.ui.create_button_group_view(session, "what whould you like to see?", buttons).draw()
+self.ui.create_button_group_view(session, "What do you want to do?", buttons).draw()
 self.ui.create_text_view(session, "You pressed a button!").draw()
 ```
 
@@ -130,18 +142,25 @@ In order to do something when the user presses a button you need to write the fu
 ```python
 def main(self, session: Session):
     buttons = []
-    buttons.append(self.ui.create_button_view("information about Germany", lambda s: self.get_specific_country_data(s, "germany")))
-    buttons.append(self.ui.create_button_view("information about Israel", lambda s: self.get_specific_country_data(s, "israel")))
+    buttons.append(self.ui.create_button_view("Change group name", lambda s: self.change_name(group)))
+    buttons.append(self.ui.create_button_view("Change group description", lambda s: self.change_description(group)))
+    buttons.append(self.ui.create_button_view("Add participants", lambda s: self.add_participants(group)))
+    buttons.append(self.ui.create_button_view("Subtract participants", lambda s: self.subtract_participants(group)))
+    buttons.append(self.ui.create_button_view("Add admins", lambda s: self.add_admins(group)))
+    buttons.append(self.ui.create_button_view("Subtract admins", lambda s: self.subtract_admins(group)))
 
-    self.ui.create_button_group_view(session, "what whould you like to see?", buttons).draw()
+    self.ui.create_button_group_view(session, "What do you want to do?", buttons).draw()
 
 def get_specific_country_data(self, session: Session, country: str):
     data = self.data[country]
     self.ui.create_text_view(session, data).draw() 
 
+def change_name(self, group):
+    self.ui.create_text_view(session, "What is the new group name?").draw()
+    self.ui.get_text(session, self.newName)
 ```
 
-When the user will press the button that says "information about Germany" the function will be called with the parameter. Note that both buttons call the same function, get_specific_country_data, but with different parameter - "Germany" or "Israel"
+When the user will press the button that says "Change group name" the function will be called with the parameter.
 
 ## Get text from user
 
