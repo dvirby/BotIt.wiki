@@ -2,7 +2,7 @@ Simply to go further and faster when developing software applications that have 
 
 Thousands of companies like Bosch, Barclays, and Morgan Stanley run their businesses on MongoDB, and use it to handle their most demanding apps in areas like IoT, Gaming, Logistics, Banking, e-Commerce, and Content Management.
 
-MongoDB is a great choice if you need to:
+**MongoDB is a great choice if you need to:**
 
 * Represent data with natural clusters and variability over time or in its structure
 * Support rapid iterative development.
