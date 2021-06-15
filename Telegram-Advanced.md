@@ -1,4 +1,4 @@
-כאן תמצאו פעולות מתקדמות ביכולת התקשורת של הפיצ'ר שלכם עם הבוט.
+Here you will find advanced actions in the ability of your feature to communicate with the bot.
 
 <div dir="rtl" align="right">
 
@@ -7,9 +7,9 @@
 </div>
 
 
-## שליחת לוח שנה
+## Sending a calendar
 
-יצירת view של לוח שנה (בחירת תאריך) ואז הציור שלה תתבצע באופן הבא:
+Create a `calendar view` (select a date) and then draw it as follows:
 
 ```python 
 msg = self.ui.create_date_choose_view(session, choose_callback, chosen_date,view_container,title)
@@ -17,25 +17,24 @@ msg = self.ui.create_date_choose_view(session, choose_callback, chosen_date,view
 msg.draw()
 ```
 
-| פרמטר | הסבר |
+| parameter | explanation |
 | ------ | ------ |
-| session | אובייקט session הרגיל, הוא תמיד מועבר לכם כפרמטר. |
-| choose_callback | הפונקציה שתיקרא כאשר המשתמש משנה את הבחירה של התאריך בלוח השנה. | 
-| chosen_date | התאריך שיהיה מסומן בהתחלה, כאשר הלוח נשלח למשתמש. יכול להיות None ואז לא יהיה יום נבחר בהתחלה. | 
-| title | הכותרת שנרצה לשים בראש לוח השנה. אם לא נכניס כלום, תהיה "בחר תאריך". |
+| session | The usual `session` object, it is always passed to you as a parameter. |
+| choose_callback | The function to be called when the user changes the date selection in the calendar. | 
+| chosen_date | The date that will be mark at the beginning, when the board is sent to the user. Can be `None` and then there will be no selected day at first. | 
+| title | The title we want to put at the top of the calendar. If we don't enter anything, there will be "Select Date". |
 
 ![Choose_Date](uploads/df13f0e7a5401dc35c2544d359482148/Choose_Date.png)
 
-לאחר שליחת לוח שנה, כאשר המשתמש יבחר תאריך הפונקציה choose_callback תיקרא עם הפרמטרים הבאים:
+After sending a calendar, when the user selects the date of the function `choose_callback` will be called with the following parameters:
 
-
-| פרמטר | הסבר |
+| parameter | explanation |
 | ------ | ------ |
-| view | מצביע לDateChooseView הספציפי שעליו המשתמש לחץ, למקרה שלא שמרתם אותו בעצמכם ואתם רוצים לערוך אותו לאחר לחיצה.|
-| session | אובייקט session הרגיל | 
-| date | התאריך שנבחר. | 
+| view | Pointer to the specific `DateChooseView` that the user clicked on, in case you didn't save it yourself and you want to edit it after clicking.|
+| session | The normal session object | 
+| date | The selected date. | 
 
-קטע הקוד הבא ישלח למשתמש את התאריך שהוא בחר:
+The following code snippet will send the user the selected date:
 
 ```python 
 
@@ -49,9 +48,9 @@ def choose_callback(self, view, session, date):
 
 ```
 
-## שליחת שעון
+## Sending a watch
 
-יצירת view של שעון (בחירת שעה) ואז הציור שלה תתבצע באופן הבא:
+Create a `watch view` (select an hour) and then draw it as follows:
 
 ```python 
 msg = self.ui.create_time_choose_view(session, choose_callback, chosen_time)
@@ -59,16 +58,16 @@ msg = self.ui.create_time_choose_view(session, choose_callback, chosen_time)
 msg.draw()
 ```
 
-| פרמטר | הסבר |
+| parameter | explanation |
 | ------ | ------ |
-| session | אובייקט session הרגיל, הוא תמיד מועבר לכם כפרמטר. |
-| choose_callback | הפונקציה שתיקרא כאשר המשתמש משנה את הבחירה של התאריך בלוח השנה. | 
-| chosen_time | שעה שתהיה מסומנת בהתחלה, כאשר השעון נשלח. | 
+| session | The usual `session` object, it is always passed to you as a parameter. |
+| choose_callback | The function to be called when the user changes the date selection in the calendar. | 
+| chosen_time | An hour to be marked at the beginning, when the clock is sent. | 
 
 ![Choose_Time](uploads/b3940b8b5949aeb5f0181ccfd701014a/Choose_Time.png)
 
 
-קטע הקוד הבא ישלח למשתמש את הזמן שהוא בחר:
+The following code snippet will send the user the time he selected:
 
 ```python 
 
