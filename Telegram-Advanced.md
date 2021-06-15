@@ -23,9 +23,9 @@ msg.draw()
 | choose_callback | The function to be called when the user changes the date selection in the calendar. | 
 | chosen_date | The date that will be mark at the beginning, when the board is sent to the user. Can be `None` and then there will be no selected day at first. | 
 | title | The title we want to put at the top of the calendar. If we don't enter anything, there will be "Select Date". |
-<p>
+
 ![Choose_Date](uploads/df13f0e7a5401dc35c2544d359482148/Choose_Date.png)
-</p>
+
 After sending a calendar, when the user selects the date of the function `choose_callback` will be called with the following parameters:
 
 | parameter | explanation |
