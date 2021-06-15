@@ -16,8 +16,22 @@ def check_available(self,name:str) -> bool:
 
 `washing_machine_db` is the document, the object.
 
- `washing_machine_db.objects()` is all the objects of `washing_machine_db` that exist.
+`washing_machine_db.objects()` is all the objects of `washing_machine_db` that exist.
 
 `washing_machine_db.objects(name=name)`- filter, give only the objects' that the field name is equal to name
 
+# Make changes on DB
 
+```python
+def hold(self,name:str,mode:str,end_time:datetime, user:User)-> bool:
+    """catching the washing machine to use"""
+    if(not self.check_available(name)):
+        return False
+    washing_machine=washing_machine_db.objects(name=name)[0]
+    washing_machine.user = user
+    washing_machine.mode = mode
+    washing_machine.remind = False
+    washing_machine.end_time = end_time
+    washing_machine.save()
+    return True
+```
