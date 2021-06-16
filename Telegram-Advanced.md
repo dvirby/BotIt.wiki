@@ -81,26 +81,27 @@ def choose_callback(self, view, session, time):
 ```
 
 
-## שליחת רשימת שמות הכי דומים (בדומה לפיצ'ר arp)
+## Submit a list of the most similar names (similar to `arp feature`)
 
-שליחת רשימת שמות הכי דומים לטקסט מסויים מתוך מאגר של אובייקטים והשם שלהם נעשית על ידי אובייקטים מסוג ClosestNameActivity.
+Sending a list of names most similar to a particular text from a repository of objects and their name is done by `ClosestNameActivity` objects.
 
-יצירת אובייקט תיעשה על ידי ui.create_closest_name_view:
+Creating an object will be done by `ui.create_closest_name_view`:
 
 ```python
 self.ui.create_closest_name_view(session, objects, key, count, func_to_call, try_again)
 ```
 
-| פרמטר | הסבר |
+| parameter | explanation |
 | ------ | ------ |
-| session | אובייקט session הרגיל, הוא תמיד מועבר לכם כפרמטר. |
-| objects | מילון שמתאים שם לכל אובייקט. יוחזו לfunc_to_call רשימה של אובייקט שהשם שמתאים לו הכי קרוב לkey|
-| key | השם לחיפוש מתוך המילון |
-| count | כמות האפשרויות שיש להציג |
-| func_to_call | פונקציה שתיקרא כאשר המשתמש יבחר אופציה. הפונקציה צריכה לקבל session ועוד משתנה o שיכיל את האובייקט עם השם שנבחר. | 
-| try again | פונקציה שתיקרא אם המשתמש ילחץ על כפתור 'נסה שנית'. צריכה לקבל רק session. |
+| session | The usual `session` object, it is always passed to you as a parameter. |
+| objects | A dictionary that fits there for each object. `func_to_call` will be assigned a list of an object whose name is closest to the key|
+| key | The name to search from the dictionary |
+| count | The amount of options to be presented |
+| func_to_call | A function to be called when the user selects an option. The function should have a `session` and another variable o that will contain the object with the selected name. | 
+| try again | A function that will be called if the user clicks the 'try again' button. Should only get `session`. |
 
-דוגמה לשימוש בclosest_name_view מתוך arp להלן:
+Example of using `closest_name_view` from `arp` below:
+
 ```python
 
 users = User.objects
@@ -120,26 +121,28 @@ def try_again(s: Session) -> None:
 self.ui.create_closest_name_view(session, data, name, 5, lambda s,u: self.button_pressed(s, u), try_again).draw()
 
 ```
-השורה הראשונה מקבלת את כל המשתמשים הקיימים.
 
-לולאת הfor יוצרת מילון שמתאים לכל משתמש את השם שלו.
-פונקציית הtry_again היא פונקציה שקוראת לפעולה הקודמת main.
-השורה האחרונה יוצרת closest_name_activity עם הsession הנוכחי, עם המילון של המשתמשים והשמות שלהם, עם השם שמחפשים, עם 5 אפשרויות בחירה, ופונקציה שקוראת לפעולה הבאה button_pressed עם המשתמש שנבחר.
+The first line accepts all existing users.
 
-
-## ביצוע פעולה בזמן קבוע בעתיד
-
-ביצוע פעולה בזמן קבוע בעתיד (למשל, כל שעה, או כל יום ראשון בשעה 3:00) תתבצע על ידי אובייקט Job. אובייקט Job מורכב משלושה מרכיבים: הפונקציה שתיקרא בזמן מסויים, הפרמטרים שהיא תקבל כשהיא תיקרא, והזמן שבו היא תיקרא.
+The `for` loop creates a dictionary that matches each user's name.
+The try_again function is a function that calls the previous method `main`.
+The last line creates closest_name_activity with the current `session`, with the dictionary of users and their names, with the name they are looking for, with 5 choices, and a function that calls the next action `button_pressed` with the selected user.
 
 
-ניתן ליצור Job קבוע רק במקום אחד, בפונקציית הget_scheduled_jobs. זוהי פונקציה שנמצאת בכל פיצ'ר ומחזירה רשימה של Jobים קבועים של הפיצ'ר. 
+## Performing an action at a fixed time in the future
 
-למשל, אם נרצה להכין פיצ'ר ששולח "בוקר טוב" לכל המתלם כל בוקר בשעה 7:00, נכתוב את הקוד הבא בתוך המחלקה good_morning.py (המחלקה של הפיצ'ר).
+Performing an action at a fixed time in the future (for example, every hour, or every Sunday at 3:00) will be performed by a `Job` object. A `job` object consists of three components: the function that will be called at a certain time, the parameters that it will receive when it is called, and the time it will be called.
+
+The method `job` can only be created in one place, in the `get_scheduled_jobs` function. This is a function that is found in every feature and returns a list of fixed jobs of the feature.
+
+
+For example, if we want to make a feature that sends a "good morning" to everybody in the organization every morning at 7:00, we will write the following code inside the `good_morning.py` class (the feature class).
+
 
 ```python
 
 def main(self, session: Session):
-    self.ui.create_text_view(session, "בוקר טוב!").draw()
+    self.ui.create_text_view(session, "Good Morning!").draw()
 
 def get_scheduled_jobs(self) -> [ScheduledJob]:
     jobs = []
@@ -150,19 +153,18 @@ def get_scheduled_jobs(self) -> [ScheduledJob]:
 
 ```
 
+The `main` function just sends a text message to the user in the `session` as we have done so far. What makes main called every user every morning is the `get_scheduled_jobs` function. We will go through it line by line.
 
- הפונקציה main בסך הכל שולחת הודעת טקסט למשתמש בsession כמו שעשינו עד עכשיו. מה שגורם לmain להיקרא לכל משתמש כל בוקר הוא הפונקציה get_scheduled_jobs. נעבור עליה שורה שורה.
 
+First of all, create an empty array of `jobs`.
 
-קודם כל, יוצרים מערך jobs ריק.
+Then, go through each `user` by reading from `DB`.
 
-אחר כך, עוברים על כל user על ידי קריאה מהdb. 
+For each `user`, add a new `Job` array. Its first parameter is a mandatory parameter that represents the function to be called. Here we used a `lambda` that calls `self.main` with a `session` that is suitable for a user who is currently working with it. The second parameter (empty list) is the list of parameters that will be passed to the function. Here we used `lambda` that does not accept parameters and therefore passes an empty list. Each additional parameter after these two mandatory parameters indicates a time at which the action will be called. Here the asterisk in day means every day, and the 3 in hour means at 3 in the morning. Full details on time markers can be seen [here](https://apscheduler.readthedocs.io/en/stable/modules/triggers/cron.html).
 
-לכל user, מוסיפים למערך Job חדש. הפרמטר הראשון שלו הוא פרמטר חובה המייצג את הפונקציה שתיקרא. כאן השתמשנו בlambda שקורא לself.main עם session שמתאים למשתמש שכרגע עובדים איתו. הפרמטר השני (רשימה ריקה) הוא רשימת הפרמטרים שיועברו לפונקציה. כאן השתמשנו בlambda שלא מקבלת פרמטרים ולכן מעבירים רשימה ריקה. כל פרמטר נוסף לאחר שני הפרמטרים החובה הללו מציין זמן שבו הפעולה תיקרא. כאן הכוכבית בday אומר כל יום, וה3 בhour אומר בשעה 3 בבוקר. ניתן לראות פירוט מלא על מצייני זמן [כאן](https://apscheduler.readthedocs.io/en/stable/modules/triggers/cron.html).
+## Send a message to another user
 
-## שליחת הודעה למשתמש אחר
-
-ניתן לשלוח הודעות גם למשתמשים שאינם המשתמש ששלח את ההודעה. 
+Messages can also be sent to `users` other than the user who sent the message.
 
 על מנת לעשות זאת, יש ליצור אובייקט Session חדש עבור הuser שאליו נרצה לשלוח הודעה. למשל, נדגים קיצד ניתן ליצור פיצ'ר annoy ששולח הודעה לכל המשתמשים מהמחזור של מי שהפעיל אותו.
 
