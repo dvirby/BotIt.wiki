@@ -166,7 +166,7 @@ For each `user`, add a new `Job` array. Its first parameter is a mandatory param
 
 Messages can also be sent to `users` other than the user who sent the message.
 
-על מנת לעשות זאת, יש ליצור אובייקט Session חדש עבור הuser שאליו נרצה לשלוח הודעה. למשל, נדגים קיצד ניתן ליצור פיצ'ר annoy ששולח הודעה לכל המשתמשים מהמחזור של מי שהפעיל אותו.
+To do this, a new `session` object must be created for the `user` to whom we want to send a message. For example, we demonstrate how to create a `annoy` feature that sends a message to all users from the organization.
 
 ```python
 
@@ -178,17 +178,17 @@ Messages can also be sent to `users` other than the user who sent the message.
             user_session = self.ui.create_session("annoy", user)
             self.ui.create_text_view(user_session, txt).draw()
 
-        self.ui.create_text_view(session, "הצקתי לכולם").draw()
+        self.ui.create_text_view(session, "I bullied everyone").draw()
 
 ```
 
-נעבור על קטע הקוד שורה שורה. ראשית, הוא נמצא בפונקציית main של הפיצ'ר, כלומר הוא מתבצע כאשר מישהו בוחר בפיצ'ר בתפריט הראשי. 
+We will go over the code section line by line. First, it is in the `main` function of the feature, meaning it is executed when someone selects a feature in the main menu.
 
-השורה הראשונה מוצאת את כל המשתמשים מהמחזור של המשתמש שהתחיל את הפיצ'ר.
+The first line finds all users from the organization of the user who started the feature.
 
-השורה השנייה יוצרת את הטקסט שישלח לכל המשתמשים.
+The second line creates the text that will be sent to all users.
 
-לולאת הfor עוברת על כל משתמש במחזור. לכל משתמש היא יוצרת session חדש על ידי הפעולה הבאה:
+The `for` loop goes through every user in the organization. For each user it creates a new `session` by the following action:
 
 ```python
 
@@ -196,15 +196,15 @@ Session.create_session(feature_name, user)
 
 ```
 
-| פרמטר | הסבר |
+| parameter | explanation |
 | ------ | ------ |
-| feature_name | שם הפיצ'ר שיוצר את הsession. צריך להיות זהה לשם הפיצ'ר שאתם כותבים. |
+| feature_name | The name of the feature that creates the `session`. Should be the same as the name of the feature you are writing. |
 
-| user| המשתמש שעבורו תיווצר הsession, אובייקט מסוג User | 
+| user| The user for whom the session will be created, a `user` object | 
 
-לאחר יצירת הsession החדש, שולחים למשתמש על גבי הsession החדש את ההודעה. שימו לב להעברת הפרמטר user_session שנוצר עבור המשתמש הספציפי שאליו שולחים הודעה.
+After creating the new `session`, the message is sent to the user on the new `session`. Note the passing of the `user_session` parameter generated for the specific user to whom the message is being sent.
 
-לבסוף, לאחר שליחת הודעה לכל המשתמשים במחזור, שולחים הודעה גם למשתמש המקורי שפתח את הפיצ'ר. הפעם מעבירים את הsession המקורי, שמשויך תמיד למשתמש שיזם את פתיחת הפיצ'ר.
+Finally, after sending a message to all users in the organization, a message is also sent to the original user who opened the feature. This time the original `session` is transferred, which is always associated with the user who initiated the opening of the feature.
 
 ## Create a form
 
