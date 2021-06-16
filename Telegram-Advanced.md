@@ -64,7 +64,7 @@ msg.draw()
 | choose_callback | The function to be called when the user changes the date selection in the calendar. | 
 | chosen_time | An hour to be marked at the beginning, when the clock is sent. | 
 
-![Choose_Time](uploads/b3940b8b5949aeb5f0181ccfd701014a/Choose_Time.png)
+![Choose_Time](uploads/cde41068fd1e29c03d71253cc054aa6a62045b71/time_view.png)
 
 
 The following code snippet will send the user the time he selected:
