@@ -22,17 +22,18 @@
 15. [ARP](arp)
 16. [Library](feature_library)
 17. [Washing machine](Washing-machine)
-18. [Groups](Groups-Features)
+18. [Reminder](Reminder)
+19. [Groups](Groups-Features)
 
 # Database
-19. [Why use DB?](Why-use-DB)
-20. [Object](Object)
-21. [Fields]
-22. [Make changes and access to DB](Make-changes-and-access-to-DB)
+20. [Why use DB?](Why-use-DB)
+21. [Object](Object)
+22. [Fields]
+23. [Make changes and access to DB](Make-changes-and-access-to-DB)
 
 # System description- Architecture of the project - soon...
-23. [Explanation of the terms]
-24. [Diagram of the Flow]
+24. [Explanation of the terms]
+25. [Diagram of the Flow]
 
 
 
