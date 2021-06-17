@@ -2,6 +2,7 @@ Reminder is example for feature that used in `clear`, `calendar view`, `watch vi
 
 # Important Examples
 
+.
 
 ## use `get_text`
 
