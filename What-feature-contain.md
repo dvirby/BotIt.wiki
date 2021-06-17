@@ -4,9 +4,9 @@ On this page we will describe what your new feature is going to look like. Your 
 
 # Features in the project
 
-What is important for you right now is to know ** that in the main folder of the project there is a folder called Features **. Within this folder are all the features of the system (divided into categories). In each category (which is itself a folder) there are ** Feature Folders **. A feature folder is going to be a folder that combines everything a particular feature needs (for example its code, its access model to `DataBase` and more).
+What is important for you right now is to know **that in the main folder of the project there is a folder called Features**. Within this folder are all the features of the system (divided into categories). In each category (which is itself a folder) there are **Feature Folders**. A feature folder is going to be a folder that combines everything a particular feature needs (for example its code, its access model to `DataBase` and more).
 
-** Tip **: The installation script (which you ran to install the `Bot it``s workspace) created a new feature folder (if the name of your feature) inside the Features folder.
+**Tip**: The installation script (which you ran to install the `Bot it``s workspace) created a new feature folder (if the name of your feature) inside the Features folder.
 
 # Feature folder structure
 
@@ -14,13 +14,13 @@ What is important for you right now is to know ** that in the main folder of the
 
 This folder is going to be your department that communicates with the UI (ie the user interface - buttons, text and more) of Telegram. In particular, a feature should have one class that inherits from the BotFeature class.
 
-** Very important! ** - ** Although this department is your main department, which is responsible for the interaction with the user, but for your feature to survive over time do not perform calculations and logical processing. Instead, call the functions that are in other classes that you write in the Logic folder. **
+**Very important!** - **Although this department is your main department, which is responsible for the interaction with the user, but for your feature to survive over time do not perform calculations and logical processing. Instead, call the functions that are in other classes that you write in the Logic folder.**
 
 ### `Logic` folder
 
 In this folder you will keep all the departments you need for your feature, which perform logical calculations (information processing, data access, various calculations, and more). There is no template here, just make departments that will help you.
 
-** Very important - you need to completely disconnect between departments that deal with logic, and departments that deal with UI. Therefore, the classes in this folder should not be familiar with things like UI, Session and anything else related to user interaction. **
+**Very important - you need to completely disconnect between departments that deal with logic, and departments that deal with UI. Therefore, the classes in this folder should not be familiar with things like UI, Session and anything else related to user interaction.**
 
 Example of using the two folders: The ARPFeature class inside the UI folder receives a text from the user (which is a UI), and asks the ARPLogic class which is in the Logic folder to bring the people most similar to it (which is logic).
 
