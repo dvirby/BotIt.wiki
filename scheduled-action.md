@@ -6,5 +6,5 @@ def start_sync_action_by_timer( delay:int, action: Callable)
 ```
 
 ```python
-def start_sync_action_by_date(date:datetime, action: Callable)
+def start_sync_action_by_date( date:datetime, action: Callable)
 ```
