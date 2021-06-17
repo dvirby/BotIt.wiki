@@ -1,6 +1,6 @@
 `scheduled_action` class allows you to create scheduled one-time method.
 
-`Useful methods`
+## Useful methods
 
 ### by delay
 
