@@ -17,7 +17,7 @@
 12. [View options]
 
 # Features
-13. [What feature contain?]
+13. [What feature contain?](What-feature-contain?)
 # Examples for features
 15. [ARP](arp)
 16. [Library](feature_library)
@@ -25,7 +25,7 @@
 18. [Groups](Groups-Features)
 
 # Database
-19. [Why use DB?](Why-use-DB?)
+19. [Why use DB?](Why-use-DB)
 20. [Object](Object)
 21. [Fields]
 22. [Make changes and access to DB](Make-changes-and-access-to-DB)
