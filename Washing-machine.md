@@ -1,5 +1,7 @@
-Washing machine is example for feature that used in `mongoDB` technology and also used in `schedule_actions` class.
-Let's see some important parts in this feature. 
+**Washing machine is example for feature that used in `mongoDB` technology and also used in `schedule_actions` class.**
+**Let's see some important parts in this feature. **
+
+# Important Example 
 
 This part of code check if exist objects in the collection `washing_machine_db`
 
@@ -7,7 +9,7 @@ This part of code check if exist objects in the collection `washing_machine_db`
 if (len(washing_machine_db.objects) == 0):
     self.details += f"\n\n***No have washing machines to display***"
 ```
-## Explain
+### Explain
 
 * `len(washing_machine_db.objects) == 0` check if have objects in `washing_machine_db` collection
 
@@ -21,7 +23,7 @@ for machine in washing_machine_db.objects:
           self.details+= f"\n\n***Washing machine name: {machine.name}***\n***Status: *** Used\n***by: ***{machine.user.name}\n***until:*** {machine.end_time.strftime('%Y-%m-%d, %H:%M')}"
 ```
 
-## Explain
+### Explain
 
 * `washing_machine_db` the collection
 * `washing_machine_db.objects` give all the objects in the collection `washing_machine_db`
@@ -40,5 +42,5 @@ def check_available(self,name:str) -> bool:
     return False
 ```
 
-## Explain 
+### Explain 
 `washing_machine=washing_machine_db.objects(name=name)` filter and give only the objects that their name equal to name (the first one is the `field`, and the second `value`.
