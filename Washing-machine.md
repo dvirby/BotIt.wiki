@@ -35,7 +35,7 @@ for machine in washing_machine_db.objects:
 * **`washing_machine_db`-** the collection
 * **`washing_machine_db.objects`-** give all the objects in the collection `washing_machine_db`
 * **`machine`-** is a `washing_machine_db` object
-* `**machine.name`- **give the value of the field `name` of the object `machine`
+* **`machine.name`-** give the value of the field `name` of the object `machine`
 
  
 ## Filter objects by criterions
