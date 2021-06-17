@@ -11,7 +11,7 @@
 
 # API - Tools
 8. [Google sheets](Google-Sheets)
-9. [scheduled_action](scheduled-action)
+9. [Scheduled action](scheduled-action)
 10. [Get closet name]
 11. [Groups API](Groups-API)
 12. [View options]
