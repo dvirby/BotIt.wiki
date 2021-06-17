@@ -1,5 +1,8 @@
 `scheduled_action` class allows you to create scheduled one-time method.
 
+`Useful methods`
+
+### by delay
 
 ```python
 def start_sync_action_by_timer( delay:int, action: Callable)
@@ -9,6 +12,8 @@ def start_sync_action_by_timer( delay:int, action: Callable)
 | ------ | ------ |
 | delay | The time of the delay (in seconds), from the moment the method called. | 
 | choose_callback | The function to be called when the time is ending. | 
+
+### by date
 
 ```python
 def start_sync_action_by_date( date:datetime, action: Callable)
