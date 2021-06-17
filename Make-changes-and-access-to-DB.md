@@ -35,3 +35,9 @@ def hold(self,name:str,mode:str,end_time:datetime, user:User)-> bool:
     washing_machine.save()
     return True
 ```
+
+### Explain:
+
+`washing_machine.save()` update or create new object in the collection `washing_machine_db`.
+
+`washing_machine_db.objects(name=name)`- filter, give only the objects' that the field name is equal to name
