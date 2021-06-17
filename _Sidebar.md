@@ -21,7 +21,7 @@
 # Examples for features
 15. [ARP](arp)
 16. [Library](feature_library)
-17. [Washing machine]
+17. [Washing machine](Washing-machine)
 18. [Groups](Groups-Features)
 
 # Database
