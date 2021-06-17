@@ -40,4 +40,4 @@ This example taken from `Washing machine` feature, let's take a quick look:
 scheduled_action.start_sync_action_by_date(hold_time, lambda: Reminder.show_task(self, session, hold_details))
 ```
 
-this code line, call to the function `Reminder.show_task(self, session, hold_details)` that remind the user the washing machine ending in `hold_time`.
+this code line, call to the function `Reminder.show_task(self, session, hold_details)` that remind the user the washing machine ending in `hold_time` (this variable is `datetime` variable).
