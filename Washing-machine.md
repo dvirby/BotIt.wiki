@@ -1,7 +1,9 @@
 **Washing machine is example for feature that used in `mongoDB` technology and also used in `schedule_actions` class.**
 **Let's see some important parts in this feature. **
 
-# Important Example 
+# Important Examples
+
+## check if exit objects in the collection
 
 This part of code check if exist objects in the collection `washing_machine_db`
 
@@ -13,6 +15,7 @@ if (len(washing_machine_db.objects) == 0):
 
 * `len(washing_machine_db.objects) == 0` check if have objects in `washing_machine_db` collection
 
+## get values of field of object
 
 This part of code add to the variable `self.details` the info about each `object` of `washing_machine_db`
 ```python
@@ -29,6 +32,8 @@ for machine in washing_machine_db.objects:
 * `washing_machine_db.objects` give all the objects in the collection `washing_machine_db`
 * `machine` is a `washing_machine_db` object
 * `machine.name` give the value of the field `name` of the object `machine`
+
+## filter objects by criterions
 
 The following code check if washing machine is in work:
 
