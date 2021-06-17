@@ -3,7 +3,7 @@ Reminder is example for feature that used in `clear`, `calendar view`, `watch vi
 # Important Examples
 
 
-## use `time view`
+## use `get_text`
 
 This part of code get time from the user.
 
