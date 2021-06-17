@@ -1,5 +1,10 @@
 Reminder is example for feature that used in `clear`, `calendar view`, `watch view`, `get_text` and also used in `schedule_actions` class.
 
+.
+
+**`For the full code you invited to take a look `[`Hear`](https://github.com/dvirby/BotIt/tree/main/Features/ExamplesFeatures/Reminder)**
+
+
 # Important Examples
 
 .
