@@ -1,0 +1,40 @@
+Reminder is example for feature that used in `calendar view`, `watch view` and also used in `schedule_actions` class.
+
+# Important Examples
+ 
+## use `calendar view`
+
+This part of code get date from the user.
+
+```python
+def main(self, session: Session):
+      self.ui.create_date_choose_view(session, self.choose_date).draw()
+
+def choose_date(self, view:DateChooseView,  session: Session,chosen):
+      """choose date"""
+      self.ui.clear(session)
+      self.ui.create_time_choose_view(session,lambda v,s,d:self.choose_time(s,datetime.datetime.combine(chosen,d.time()))).draw()
+```
+### Explain
+
+* **`view:DateChooseView`-** is the object of `DateChooseView` from `create_date_choose_view` method.
+
+* **`chosen`-** is chosen date.
+
+* **`session: Session`-** is usual session.
+
+ 
+## scheduled method
+
+This part of code get time from the user.
+
+```python
+
+scheduled_action.start_sync_action_by_date( chosen,lambda s: self.show_task(session, text))
+
+```
+### Explain
+
+* **`lambda s: self.show_task(session, text)`-** the method will called.
+
+* **`chosen`-** the date the method will start.
