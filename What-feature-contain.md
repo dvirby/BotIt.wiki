@@ -1,4 +1,4 @@
-# introduction
+# Introduction
 
 On this page we will describe what your new feature is going to look like. Your feature consists of several folders, each of which has its own role.
 
