@@ -53,4 +53,4 @@ def check_available(self,name:str) -> bool:
 ```
 
 ### Explain 
-`washing_machine=washing_machine_db.objects(name=name)` filter and give only the objects that their name equal to name (the first one is the `field`, and the second `value`.
+* `washing_machine=washing_machine_db.objects(name=name)` filter and give only the objects that their name equal to name (the first one is the `field`, and the second `value`.
