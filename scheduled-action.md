@@ -10,8 +10,16 @@ def start_sync_action_by_timer( delay:int, action: Callable)
 
 | parameter | explanation |
 | ------ | ------ |
-| delay | The time of the delay (in seconds), from the moment the method called. | 
+| delay | The time of the delay (in seconds), from the moment the method called. (int)| 
 | choose_callback | The function to be called when the time is ending. | 
+
+## Example
+
+```python
+scheduled_action.start_sync_action_by_delay(time_left, self.time_is_up)
+```
+
+this code line, call to the function `self.time_is_up` when gone `time` seconds from the moment `start_sync_action_by_delay` called.
 
 ### by date
 
@@ -21,7 +29,7 @@ def start_sync_action_by_date( date:datetime, action: Callable)
 
 | parameter | explanation |
 | ------ | ------ |
-| chosen_date | The date the method will called. | 
+| chosen_date | The date the method will called. (datetime object) | 
 | choose_callback | The function to be called when the time is ending. | 
 
 ## Example
