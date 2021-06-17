@@ -24,7 +24,7 @@ msg.draw()
 | chosen_date | The date that will be mark at the beginning, when the board is sent to the user. Can be `None` and then there will be no selected day at first. | 
 | title | The title we want to put at the top of the calendar. If we don't enter anything, there will be "Select Date". |
 
-![Choose_Date](uploads/df13f0e7a5401dc35c2544d359482148/time_view.png)
+![choose_date](uploads/df13f0e7a5401dc35c2544d359482148/time_view.png)
 
 After sending a calendar, when the user selects the date of the function `choose_callback` will be called with the following parameters:
 
@@ -64,7 +64,7 @@ msg.draw()
 | choose_callback | The function to be called when the user changes the date selection in the calendar. | 
 | chosen_time | An hour to be marked at the beginning, when the clock is sent. | 
 
-![Choose_Time](uploads/cde41068fd1e29c03d71253cc054aa6a62045b71/time_view.png)
+<p align="center">![time_view](https://user-images.githubusercontent.com/40819863/122402662-5d21de00-cf86-11eb-8c05-d91dda5c7fd5.png)</p>
 
 
 The following code snippet will send the user the time he selected:
