@@ -30,10 +30,9 @@
 21. [Fields]
 22. [Make changes and access to DB](Make-changes-and-access-to-DB)
 
-# System description- Architecture of the project
+# System description- Architecture of the project - soon...
 23. [Explanation of the terms]
 24. [Diagram of the Flow]
-25.
 
 
 
