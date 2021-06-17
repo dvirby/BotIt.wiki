@@ -16,7 +16,7 @@ if (len(washing_machine_db.objects) == 0):
 ```
 ### Explain
 
-* `len(washing_machine_db.objects) == 0` check if have objects in `washing_machine_db` collection
+* **`len(washing_machine_db.objects) == 0`-** check if have objects in `washing_machine_db` collection
 
  
 ## Get values of field of object
