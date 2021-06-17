@@ -2,7 +2,7 @@
 
 **Let's see some important parts in this feature.**
 
-`**For the full code you invited to take a look [Hear](https://github.com/dvirby/BotIt/tree/main/Features/ExamplesFeatures/WashingMachine)**`
+**For the full code you invited to take a look [Hear](https://github.com/dvirby/BotIt/tree/main/Features/ExamplesFeatures/WashingMachine)**
  
 # Important Examples
 
