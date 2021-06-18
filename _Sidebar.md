@@ -11,7 +11,6 @@
 8. [Google sheets](Google-Sheets)
 9. [Scheduled action](scheduled-action)
 11. [Groups API](Groups-API)
-12. [View options]
 
 # Features
 13. [What feature contain?](What-feature-contain)
